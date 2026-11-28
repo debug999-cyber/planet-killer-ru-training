@@ -22,3 +22,7 @@ bash "Planet Killer RU + 100 credits.command"
 bash "Planet Killer RU + 100 credits.command" --self-test
 python3 planet_killer_russian.py --self-test
 ```
+
+## Доработка перевода через GitHub
+
+Облачному агенту доступен [список извлечённых английских строк](translation/candidates.jsonl) с указанием игровых скриптов. [Задача для агента](translation/AGENT.md) описывает формат словаря, проверки без игры и передачу результата на Mac.

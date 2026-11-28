@@ -1,0 +1,1626 @@
+{"source": "+1 Slot", "contexts": ["inventoryweapons/DebugDataFactory.gdc"]}
+{"source": "Debug Ship", "contexts": ["inventoryweapons/DebugDataFactory.gdc"]}
+{"source": "Gain an additional module slot for this run.", "contexts": ["inventoryweapons/DebugDataFactory.gdc"]}
+{"source": "Slot 1: -50% weapon cooldown (debug)", "contexts": ["inventoryweapons/DebugDataFactory.gdc"]}
+{"source": "CIRCLE", "contexts": ["inventoryweapons/InventoryItemWidget.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "DIAMOND", "contexts": ["inventoryweapons/InventoryItemWidget.gdc"]}
+{"source": "HEXAGON", "contexts": ["inventoryweapons/InventoryItemWidget.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "PERK", "contexts": ["inventoryweapons/InventoryItemWidget.gdc"]}
+{"source": "SQUARE", "contexts": ["inventoryweapons/InventoryItemWidget.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "TRIANGLE", "contexts": ["inventoryweapons/InventoryItemWidget.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "%.2f rad/s", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "%s: %+.1f/s (%+.2f%% Max)", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "(%+.1f%% own)", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "(+%d%% Max)", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "(MAX)", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "+%d Wingman added to fleet.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "[b]Combat Stats[/b]", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "[center][b]Black Market Orbital[/b][/center]\n[color=gray]Secure zone. Click and Drag into inventory to buy weapons/modules.[/color]", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "[center]Class %d %s[/center]", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "[color=%s][b]Est. Success Chance: %.1f%%[/b]\n[font_size=12]%s[/font_size][/color]", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "[pulse color=#%s height=0.0 freq=%.1f][color=#%s]%s[/color][/pulse]", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "[rainbow freq=%.1f val=1.0]%s[/rainbow]", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc", "ui/StarMapController.gdc"]}
+{"source": "[tornado radius=%.1f freq=2.0][color=#%s]%s[/color][/tornado]", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "[wave amp=%.1f freq=%.1f][color=#%s]%s[/color][/wave]", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Aegis", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "ui/StarMapController.gdc"]}
+{"source": "Armed with: [color=#", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Automated anti-missile laser turrets. Automatically fires at incoming enemy missiles with a 30% chance to destroy them.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Beam Duration:", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "BottomSpacer", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Burst Dmg:", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "Charge-up:", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "Class:", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "Combined burst damage of all active wingmen in a single volley.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Combined estimated Damage Per Second of all active wingmen.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "consecutive beams", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "Cooldown:", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "Core: [color=#", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Damage your Hull actually ignores: Total Reduction and Hull Reduction combined. The combination caps at 85%.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Damage your Shields actually ignore: Total Reduction and Shield Reduction combined. The combination caps at 85%.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Damage:", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "Draco", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "ui/StarMapController.gdc"]}
+{"source": "Effective Range:", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "Engine thrust relative to stock. Grows a little slower than top speed so a fast build stays smooth to steer.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Est. DPS:", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "Estimated Damage Per Second based on your equipped weapons and cooldowns.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Fire Cycle:", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "Flagship rebuilt.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "from equipped module.)[/color]", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Global damage multiplier applied to all active wingmen.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Global fire rate multiplier applied to all active wingmen.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Global Fleet Dmg Mult.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Global Fleet Fire Rate", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Global modifier affecting weapon firing rates. Lower percentages mean faster firing.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Global multiplier affecting all weapon damage output.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Grants [color=white]%+.0f%% %s[/color] upon activation.", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "Grants [color=white]+%d %s[/color] upon activation.", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "Impact Speed:", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "Kaelen", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "ui/StarMapController.gdc"]}
+{"source": "LaunchColumn", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "LoadoutScreen: NextPlanetButton not found (set Unique Name).", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "LoadoutScreen: shop_overlay_scene is not assigned!", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "LoadoutSlotsP2", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Lyra", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "ui/StarMapController.gdc"]}
+{"source": "Maximum detection and engagement distance for Point Defense systems.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Mount:", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "Nova", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "ui/StarMapController.gdc"]}
+{"source": "Number of allied escort ships currently deployed in your fleet.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Obscura", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "ui/StarMapController.gdc"]}
+{"source": "Orion", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "ui/StarMapController.gdc"]}
+{"source": "Passive Perk • [color=#", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "Payload:", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "Player 1 - %s", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Player 2 - %s", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Probability that an attack will deal critical damage.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Reduces all incoming damage by this percentage. Caps at 85%.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Resumed run at Galactic Shop.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Rotation speed at or below stock top speed. Turn bonuses add together; past +75% each extra point is worth less, up to a +150% ceiling. Faster than stock, steering eases off (down to 55% at 2.5x stock speed): let off the throttle to turn tight.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "s (cooldown + beam time)", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "s per beam", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "Salvo:", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "Sector %s Prime", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Shots: 1", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "Simultaneous Beams:", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "SlotBarP2", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "SlotScrollP2", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Speed while holding the strafe button to lock your ships rotation and move sideways.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Survived planet with critical hull integrity (%d%%).", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "The amount of shield capacity restored per second.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "The damage multiplier applied when a critical hit occurs. Bonuses add together; past +200% each extra point is worth less, up to a 550% ceiling.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "The structural health pool of your escort ships.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "The total damage dealt in a single volley if all weapons fire simultaneously.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Time between Point Defense laser interceptions.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Traveled to Galactic Shop.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Vex", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "ui/StarMapController.gdc"]}
+{"source": "Volley:", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "WarpDistanceButton", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Your flagship's primary structural health. Hull damage and repairs are tracked separately for each player.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Your ship's maximum sublight velocity. Speed upgrades stack without limit and count for more here than on thrust. Speed penalties (cursed modules) only cut your hull's stock speed, your bonuses are kept.", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "Zeta", "contexts": ["inventoryweapons/LoadoutScreen.gdc", "ui/StarMapController.gdc"]}
+{"source": "• %d Hardpoints  •  Fleet Capacity %d", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "• %d Point Defense (%.0fpx, %.2fs base cooldown)", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "• [color=#888888]Slot %d:[/color] %s", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "• Hull %s  •  Shield %s", "contexts": ["inventoryweapons/LoadoutScreen.gdc"]}
+{"source": "+%d Max Hull.", "contexts": ["inventoryweapons/PerkDataFactory.gdc"]}
+{"source": "+%d Max Shield.", "contexts": ["inventoryweapons/PerkDataFactory.gdc"]}
+{"source": "+%d Slot", "contexts": ["inventoryweapons/PerkDataFactory.gdc"]}
+{"source": "+%d Slots", "contexts": ["inventoryweapons/PerkDataFactory.gdc"]}
+{"source": "+%d Wingman", "contexts": ["inventoryweapons/PerkDataFactory.gdc"]}
+{"source": "+%d Wingmen", "contexts": ["inventoryweapons/PerkDataFactory.gdc"]}
+{"source": "+%d%% Max Hull.\nFully repairs any missing current hull.", "contexts": ["inventoryweapons/PerkDataFactory.gdc"]}
+{"source": "+%d%% Max Shields.", "contexts": ["inventoryweapons/PerkDataFactory.gdc"]}
+{"source": "+%d%% Ship Speed.", "contexts": ["inventoryweapons/PerkDataFactory.gdc"]}
+{"source": "+%d%% Turn Speed.\n+%d%% Ship Speed.", "contexts": ["inventoryweapons/PerkDataFactory.gdc"]}
+{"source": "Adds +%s base Hull to all Wingmen.", "contexts": ["inventoryweapons/PerkDataFactory.gdc"]}
+{"source": "Capacitor Bank", "contexts": ["inventoryweapons/PerkDataFactory.gdc"]}
+{"source": "Enhanced Thrusters", "contexts": ["inventoryweapons/PerkDataFactory.gdc"]}
+{"source": "Gain %d additional module slot(s) for this run.", "contexts": ["inventoryweapons/PerkDataFactory.gdc"]}
+{"source": "Increase Fleet Capacity by +%d.", "contexts": ["inventoryweapons/PerkDataFactory.gdc"]}
+{"source": "Missing perk definition for: %s", "contexts": ["inventoryweapons/PerkDataFactory.gdc"]}
+{"source": "RCS Tuner", "contexts": ["inventoryweapons/PerkDataFactory.gdc"]}
+{"source": "Reinforced Hull", "contexts": ["inventoryweapons/PerkDataFactory.gdc"]}
+{"source": "Reinforced Plating", "contexts": ["inventoryweapons/PerkDataFactory.gdc"]}
+{"source": "Unknown Perk", "contexts": ["inventoryweapons/PerkDataFactory.gdc"]}
+{"source": "[/color][/b] (Lvl", "contexts": ["inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "[pulse color=#%s height=0.0 freq=%.1f]%s[/pulse]", "contexts": ["inventoryweapons/RewardCardWidget.gdc", "ui/StarMapController.gdc"]}
+{"source": "[rainbow freq=1.0 sat=0.85 val=1.0]", "contexts": ["inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "[tornado radius=%.1f freq=2.0]%s[/tornado]", "contexts": ["inventoryweapons/RewardCardWidget.gdc", "ui/StarMapController.gdc"]}
+{"source": "[wave amp=%.1f freq=%.1f]%s[/wave]", "contexts": ["inventoryweapons/RewardCardWidget.gdc", "ui/StarMapController.gdc"]}
+{"source": "AlienGlow", "contexts": ["inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "Burst:", "contexts": ["inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "CORE MODULE", "contexts": ["inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "Cursed:", "contexts": ["inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "DPS:", "contexts": ["inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "FrameOverlay", "contexts": ["inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "LevelLabel", "contexts": ["inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "PASSIVE PERK", "contexts": ["inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "RarityParticles", "contexts": ["inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "REWARD", "contexts": ["inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "ShapeOverlay", "contexts": ["inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "SLOT", "contexts": ["inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "WEAPON", "contexts": ["inventoryweapons/RewardCardWidget.gdc"]}
+{"source": "(Fused Weapon)", "contexts": ["inventoryweapons/RewardOverlay.gdc"]}
+{"source": "Armor Salvage", "contexts": ["inventoryweapons/RewardOverlay.gdc"]}
+{"source": "Engine Salvage", "contexts": ["inventoryweapons/RewardOverlay.gdc"]}
+{"source": "No Re-rolls Remaining", "contexts": ["inventoryweapons/RewardOverlay.gdc"]}
+{"source": "Shield Salvage", "contexts": ["inventoryweapons/RewardOverlay.gdc"]}
+{"source": "+10% Bore Strength.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "+10% Missile Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "+10% Projectile Explosion.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "20% Shield Damage Reduction.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "6 PD systems.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "6 Point Defense Systems.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "7 hardpoints and two escorts.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A balanced drone carrier acting as a mobile defensive perimeter.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A balanced, agile cruiser with exceptional baseline shielding.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A bizarre, rapid-moving energy projector.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A brutal multi-gun platform that overwhelms targets.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A carrier that deploys larger sized drones (70%).", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A classic high-speed hit-and-run bomber.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A covert drone coordinator designed for deep-strike hit-and-run tactics.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A covert drone-carrier deploying cloaked strike fighters.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A cruiser retrofitted to coordinate heavily armored drone escorts.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A dedicated demolition bomber for cracking high-value targets.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A dense dreadnought core designed to slowly crush enemy lines.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A fast-attack cruiser hybrid specializing in sweeping broadside beams.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A gargantuan carrier vessel acting as a mobile drydock.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A gargantuan, skeletal orbital construction platform.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A giant multi-role platform that trades speed for overwhelming durability.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A gigantic, heavily armored multi-role platform that barely maneuvers.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A heavily modernized Aegis frame meant to hold the line.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A highly compact command node running aggressive salvage algorithms.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A highly customized shielding platform.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A highly evasive bomber that strips defensive plating for raw engine power.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A highly resilient command cruiser.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A highly sensitive recon vessel with extreme over-the-horizon tracking.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A highly versatile screen cruiser equipped with advanced point defense sensors.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A hyper-dense spinal accelerator with maneuvering thrusters attached.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A hyper-fast stealth interceptor built around concentrated energy grids.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A large command vessel adhering to strict military protocols.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A massive drone carrier that acts as a mobile hive.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A massive hit profile and awful top speed, but prints ordnance endlessly.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A massive, blocky smelting forge turned super-weapon.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A microscopic stealth bomber frame packed with multi-role hardware.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A mobile staging ground deploying elite escorts.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A multi-role stealth frame prioritizing volume of fire over evasion.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A needle-thin towing vessel with a notoriously small frontal hitbox.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A point-blank demolition craft built to fly directly into planetary cores.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A single hit of any kind will destroy this ship instantly (-80% Max Hull/Shield).", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A sleek, high-speed cruiser built around a massive energy reactor.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A sprawling dreadnought carrying capital-grade shield emitters.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A sprawling, wide scaffolding ship designed to weave gravitational tethers.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A super-capital command ship representing the pinnacle of dreadnought engineering.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A surprisingly agile vanguard packing intense energy grids.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A terrifying boom-and-zoom stealth craft designed for straight-line runs.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A terrifying frontline bruiser built for maximum aggression.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A terrifyingly massive Capital Command Ship.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A tiny, fragile command module that hides behind a massive drone swarm.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A tiny, high-risk frame blending bomber stealth with multi-role utility.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A tiny, highly versatile frame built for quick skirmishes.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A towering monument of energy projection.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A vanguard dreadnought outfitted with a massive 2000px PD radar dish.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A very narrow frontal profile that excels at sustained drilling.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A wedge-shaped fleet tender designed for extreme heat environments.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A wide, reactor-heavy dreadnought built to power continuous beam fire.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "A wide, slow industrial salvage barge retrofitted for combat.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Abysmal maneuverability.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Abyssal Warden DNV-11", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Advanced anti-missile system.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Advanced localized shield emitters.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Aegis CRS-1", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Aegis Halo MRF-10", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Aegis Prime CRS-5", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Aegis Rig XR-5", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Almost no armor or shielding. Suffers an innate -50% Max Hull penalty.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "An ancient but reliable cruiser frame with layered defenses.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "An artillery cruiser equipped with rapid-recharging barrier tech.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "An elongated dreadnought stuffed with volatile ordnance bays.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "An elongated, heavily armored deep-core drilling vessel.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "An elongated, thick-hulled geological surveyor.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "An entire moving space station. The absolute largest ship in the fleet.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "An experimental craft that routes all shield power into an evasion cloak.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "An experimental cruiser executing objective-focused bombardment.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "An experimental multi-role frame focused entirely on an impenetrable anti-missile net.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "An experimental shield-rammer that weaponizes its own defensive grid.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "An experimental stealth craft built around an unstable thermal core.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "An impregnable fortress ship designed to anchor fleet formations.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "An incredibly wide mobile shield generator that covers allied craft.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Anvil SIE-6", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Any wingmen are 10% larger than the Flagship.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "ARC", "contexts": ["inventoryweapons/ShipDataFactory.gdc", "scripts/ShipClassTraits.gdc", "scripts/ShipSelectScreen.gdc"]}
+{"source": "Argus Array DNV-17", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Armada Core FDN-5", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Armored drone deployment bays.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Ascendant CMD-2", "contexts": ["inventoryweapons/ShipDataFactory.gdc", "scripts/ShipSelectScreen.gdc"]}
+{"source": "Astounding top speed, but suffers a crushing -60% Maneuverability penalty.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Aura Swarm CMD-15", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Aurora Core CRS-4", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Avalanche DNV-8", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Bastille SIE-11", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Bastion FDN-2", "contexts": ["inventoryweapons/ShipDataFactory.gdc", "scripts/ShipSelectScreen.gdc"]}
+{"source": "Behemoth FDN-1", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Blackout SB-8", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Boasts 8 hardpoints but terrible turn speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Brief charge-up, then a thick explosive energy discharge.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Built for close-quarters planetary annihilation.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Built using salvaged Warp Jammer Station plating.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Bulwark FDN-1", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Bulwark of the gods FDN-6", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Cannon Citadel SIE-8", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Cataclysm LR-1", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Cathedral of Light and Death FDN-7", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Celestial Forge DNV-15", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Cheap forward-fired unguided rockets. Three per volley, no guidance, all enthusiasm.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Chimera SB-12", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Citadel SIE-3", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Classified Hull %s-%d", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Click-Pulse XR-14", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Close-range cone of 6 light pellets. Get in their face.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Closing speed is entirely unmatched by standard defenses.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Clunky to fly, but projects a massive defensive perimeter.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "CMD", "contexts": ["inventoryweapons/ShipDataFactory.gdc", "scripts/ShipClassTraits.gdc", "scripts/ShipSelectScreen.gdc"]}
+{"source": "Comet DNV-4", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Command module for drone wings.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Commands 9 hardpoints and 3 wingmen.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Commands a massive starting fleet.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Compressed hyper-dense armor.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Concentrated energy grids for higher powered beam weapons.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Core Driller SIE-13", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Corsair FRG-5", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Covenant CRS-6", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Crimson Tyrant DNV-10", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "CRS", "contexts": ["inventoryweapons/ShipDataFactory.gdc", "scripts/ShipClassTraits.gdc", "scripts/ShipSelectScreen.gdc"]}
+{"source": "Crucible XR-4", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Death, Destroyer of Worlds FDN-8", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Dedicated demolition vessel.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Delivers apocalyptic critical strikes, but a single stray shot will destroy it.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Designed to crack planets open with highly volatile ordnance.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Disruptor FRG-7", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Diverts immense power from main guns, suffering an innate -20% Weapon Damage penalty.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Diverts power from offensive arrays, suffering an innate -20% Weapon Damage penalty.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "DNV", "contexts": ["inventoryweapons/ShipDataFactory.gdc", "scripts/ShipClassTraits.gdc", "scripts/ShipSelectScreen.gdc"]}
+{"source": "Doubles all projectiles.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Drops devastating payloads before retreating into the void.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Eclipse SB-2", "contexts": ["inventoryweapons/ShipDataFactory.gdc", "scripts/ShipSelectScreen.gdc"]}
+{"source": "Elongated dreadnought focusing all power to forward batteries.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Emreald Weaver CRS-9", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "End of Worlds FDN-10", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Epoch of Time ARC-4", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Equinox CRS-7", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Equipped with 10 hardpoints and 8 escorts, moving with glacial inevitability.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Equipped with 8 Point Defense Systems and 4 Heavy Wingmen.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Equipped with 9 hardpoints and 7 escorts, but barely moves.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Equipped with an astounding 10 Point Defense Systems.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Event Horizon XR-9", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Excellent frontline tanking capabilities.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Exceptional top-speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Experimental engines for maneuverability.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Experimental tachyon drive. Unrivaled top speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Explosive ordinance loading mechanisms.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Extra hardpoints for overwhelming firepower.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Extremely bulky with powerful area-of-effect capabilities.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Extremely fragile but deadly in the right hands.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Extremely frail hull.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Extremely high drift and low armor.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Extremely Slow", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Extremely sluggish maneuvering.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Extremely un-armored and shielded strike craft.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Extremely wide fleet anchor.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Extremely wide profile but surprisingly nimble rotational thrusters.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Features 7 weapon hardpoints.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Features an unparalleled 2500px Point Defense Scan Range.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Fires devastating volleys.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Flies like a brick at Mach 10.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Four Point Defense Systems.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Fragile sensory arrays result in an innate -15% Max Hull penalty.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "FRG", "contexts": ["inventoryweapons/ShipDataFactory.gdc", "scripts/ShipClassTraits.gdc", "scripts/ShipSelectScreen.gdc"]}
+{"source": "Furnace SIE-5", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Gamma Alpha XR-12", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Gargantua FDN-3", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Goliath DNV-3", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Guarded by 3 large wingman dreadnaughts.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Halcyon Drift CRS-12", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Harvester MRF-2", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Has one wingman.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Heavy Vanguard Frame.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "High acceleration devastating strike craft, fires double the payload.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "High speed for a siege station platform.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "High speed missile launchers.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "High-yield critical systems.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Highly maneuverable experimental platform.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Highly predictable handling mechanics.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Hive Mother DRV-5", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Hive-Barge DRV-7", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Hosts 12 weapon hardpoints, 12 heavy wingmen, and 8 Point Defense arrays.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Houses a contained singularity to fuel its weapons and 6 escort drones.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Impenetrable anti-ordnance web.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Incredibly fast and difficult to hit.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Incredibly fast for its size, but almost entirely devoid of physical armor.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Industrial tractor beams repurposed for devastating energy output.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +10% Beam Damage & 10% Faster Weapon Cooldown.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +10% Bore Strength & +15% Heat Power.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +10% Bore Strength & +5% Beam Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +10% Crit Chance & +20% Crit Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +10% Crit Chance & +5-39% Crit Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +10% Explosion Size & +10% Bore Strength.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +10% Fleet Damage & +10% Fleet Fire Rate.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +10% Fleet Damage & +15% Fleet Fire Rate.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +10% Fleet Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +10% Fleet Hull & +5% Fleet Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +10% Heat Power & +10% Bore Strength.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +10% Max Hull & +10% Max Shield.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +10% Max Shield & +15% Shield Damage Reduction.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +10% Missile Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +10% Projectile Damage & +25% Projectiles per Fire.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +10% Projectile Speed but suffers -35% Max Shield.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +10% Ship Maneuverability & +10% Ship Speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +10% Ship Speed & +15% Projectile Speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +10% Ship Speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +10% Weapon Cooldown Speed & +200 Wingman Fleet Hull.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +10% Weapon Damage & +10% Crit Chance.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +10% Weapon Damage & +10% Explosion Size.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +10% Weapon Damage & +10% Projectile Speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +10% Weapon Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +100% Projectiles per Fire & +15% Projectile Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% Beam Damage & 15% Faster Weapon Cooldown.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% Beam Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% Crit Damage & 10% Hull Damage Reduction.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% Fleet Damage & +10% Fleet Fire Rate.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% Fleet Damage & +15% Fleet Fire Rate.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% Fleet Damage & +7% Fleet Fire Rate.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% Fleet Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% Fleet Fire Rate, +15% Fleet Damage, & +15% Wingman Hull Multiplier.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% Hull Damage Reduction.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% Max Shield & +10% Ship Maneuverability.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% Max Shield & 2% Shield Regen/sec.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% Max Shield & 8 Flat Shield Regen/sec.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% Missile Damage & +15% Explosion Size.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% PD Scan Range & 2% Shield Regen/sec.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% PD Scan Range Multiplier to further push tracking boundaries.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% Projectile Speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% Ship Maneuverability but suffers -25% Max Shield.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% Ship Maneuverability.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% Ship Speed & +10% Maneuverability.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% Ship Speed & +15% Max Shield.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% Ship Speed but suffers a -25% Max Hull penalty.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% Total Damage Reduction & +20% Max Hull.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% Weapon Cooldown Speed & +10% Projectile Speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% Weapon Damage & +10% Projectiles per Fire.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% Weapon Damage, +15% Max Hull & +15% Max Shield.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +15% Weapon projectile heat.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Beam Damage & +15% Crit Chance.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Beam Damage & +25% Heat Power.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Beam Damage & 15% Faster Weapon Cooldown.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Bore Strength, +15% Explosion Size & 10% Faster Cooldown.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Crit Chance, +20% Crit Damage & +15% Missile Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Crit Damage & +15% Missile Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Explosion Size & Bore Strength.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Explosion Size, +20% Bore Strength, & +20% Crit Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Fleet Damage & +10% Fleet Fire Rate.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Fleet Damage & +15% Projectile Speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Fleet Damage, 20% Total Damage Reduction, & +15% Heat Power.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Fleet Fire Rate & +15% Fleet Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Heat Power & +15% Explosion Size.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Max Hull & +15% Max Shield.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Max Hull & 15% Hull Damage Reduction.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Max Shield & +5 Flat Shield Regen/sec.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Max Shield & 10 Flat Shield Regen/sec.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Missile Damage & +10% Explosion Size.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Missile Damage & +15% Explosion Size.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% PD Scan Range & +10% Projectile Speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% PD Scan Range.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Projectile Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Projectile Speed & 15% Faster Weapon Cooldown.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Projectiles per Fire & +10% Weapon Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Ship Maneuverability & +15% Ship Speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Ship Speed & +15% Maneuverability.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Ship Speed but suffers a 30% Slower Weapon Cooldown.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Ship Speed but suffers a massive -30% Max Hull penalty.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Ship Speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Weapon Damage but suffers a severe -40% Max Hull penalty.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Wingman Hull Multiplier & +15% Fleet Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +20% Wingman Hull Multiplier.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +25% Beam Damage & +15% Projectile Speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +25% Bore Strength & +15% Max Hull.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +25% Crit Chance.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +25% Heat Power & +20% Explosion Size.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +25% Max Hull.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +25% Max Shield & 10 Flat Shield Regen/sec.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +25% Max Shield & 4% Shield Regen/sec.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +25% Missile Damage & +15% Projectile Speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +25% Missile Damage & +30% Projectile Speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +25% Missile Damage & +35% Projectile Speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +25% PD Scan Range & 15% Faster PD Cooldown.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +25% PD Scan Range.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +25% Projectiles per Fire & +15% Projectile Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +25% Weapon Cooldown Speed & +25% Projectiles per Fire.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +25% Wingman Hull Multiplier.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +250 Flat Wingman Hull.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +28% Projectile Speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +30% Beam Damage & +25% Ship Maneuverability.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +30% Max Shield & 20% Shield Damage Reduction.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +30% PD Scan Range & 25% Faster PD Cooldown.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +30% Projectile Speed & +20% Projectile Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +30% Ship Speed & +25% Ship Maneuverability.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +30% Ship Speed pushes it beyond safe operating limits.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +30% Wingman Hull Multiplier & +250 Flat Wingman Hull.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +300 Flat Wingman Hull & +10% Wingman Hull Multiplier.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +32% Missile Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +35% Critical Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +35% Max Shield & 15% Shield Damage Reduction.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +35% Projectile Speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +37% Beam Damage & +25% Ship Speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +375% PD Scan Range and 10 PD systems.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +40% Crit Chance & +10% Crit Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +40% Max Shield & 20% Shield Damage Reduction.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +400 Flat Wingman Hull.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +5% Beam Damage & 5% Faster Weapon Cooldown.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +5% Crit Chance & +10% Max Hull.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +5% Fleet Damage & +5% Fleet Hull.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +5% Fleet Fire Rate & +10% Fleet Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +5% Max Shield & 5% Shield Damage Reduction.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +5% Missile Damage & +9% Explosion Size.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +5% Weapon Damage & 5% Total Damage Reduction.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +5% Weapon Damage, +5% Fleet Damage, & 5% Total Damage Reduction.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +50% Heat Power & +20% Missile Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +50% Max Shield & 20% Shield Damage Reduction.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +50% Projectiles per Fire.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate +60% Crit Chance, +20% Crit Damage, & +5% Weapon Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate -10% Maneuverability.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate -20% Ship Speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate -50% PD Cooldown Time.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 10% Damage Reduction.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 10% Hull Damage Reduction & +10% Max Hull.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 10% Shield Damage Reduction.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 10% Total Damage Reduction & +5% Weapon Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 10% Total Damage Reduction.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 15% Faster PD Cooldown.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 15% Faster Weapon Cooldown but suffers -20% Max Shield.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 15% Faster Weapon Cooldown.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 15% Hull Damage Reduction & 10 Shield Regen/sec.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 15% Shield Damage Reduction & +20% Wingman Hull.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 15% Shield Damage Reduction.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 15% Total Damage Reduction & +15% Max Hull.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 15% Total Damage Reduction.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 18% Hull Damage Reduction & +5% Max Hull.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 2% Shield Regen per second.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 2% Shield Regen/sec & +10% Beam Damage.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 2% Shield Regen/sec & +10% Projectile Speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 2% Shield Regen/sec for the mother ship.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 2% Shield Regen/sec.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 20% Beam Damage and 15% Cooldown Reduction.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 20% Faster PD Cooldown.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 25% Hull Damage Reduction.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 25% Weapon Cooldown Speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 3% Shield Regen per second.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 3% Shield Regen/sec & +10% Fleet Hull.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 3% Shield Regen/sec, easily restoring shields after hit-and-run volleys.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 3% Shield Regen/sec.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 35% Total Damage Reduction.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 4% Shield Regen/sec.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 5 Flat Shield Regen/sec.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Innate 5% Hull Damage Reduction & +5% Max Hull.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Integrated ordnance foundries.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Interceptor FRG-2", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Iron Star MRF-11", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Ironfist FRG-8", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Its massive gravitational footprint makes it almost entirely unmovable.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Jackal MRF-7", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Javelin FRG-11", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Jormungandr FDN-4", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Juggernaut SIE-2", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Lancer FRG-9", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Leviathan DNV-1", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Lighter armor than typical siege platforms.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Lighter frame suffers an innate -10% Max Hull penalty.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Limited hardpoints.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Lithosphere Breaker XR-6", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Long range PD system.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Low-power emitter refracted into two thin diverging beams.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Magma Dredge DRV-6", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Massive dreadnought frame.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Massive drone carrier designed to adapt to any battlefield conditions.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Massive internal power grid.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Massive ordnance bays.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Massive power draw causes a 15% Slower Weapon Cooldown.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Mirage SB-7", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Mk1 Autocannon", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Mk1 Cluster Mortar", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Mk1 Cutting Laser", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Mk1 Flak Cannon", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Mk1 Pulse Laser", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Mk1 Rocket Pod", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Mk1 Scattergun", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Mk1 Seeker Launcher", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Mk1 Siege Cannon", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Mk1 Split Beam", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Mk1 Torpedo Tube", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Mobile dreadnought command center.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Monolith SIE-9", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "MRF", "contexts": ["inventoryweapons/ShipDataFactory.gdc", "scripts/ShipClassTraits.gdc", "scripts/ShipSelectScreen.gdc"]}
+{"source": "Nebula Warden DRV-9", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Neutron Forge MRF-6", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Nightshade XR-5", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "No Point Defense. Extremely fast and hard to hit.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "No wingmen, sacrificing fleet support for 8 weapon slots.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "No wingmen, sacrificing fleet utility for 8 heavy weapon slots.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Null-Point SB-5", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Objective Prime XR-11", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Obliteration ARC-3", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Obliterator LR-2", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Obsidian Crown DNV-13", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Omega Prime DNV-16", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Omni-Core DRV-13", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "One escort frigate.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Only has 2 starting loadout slots.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Orbital Loom XR-7", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Overclocked weapon cooling.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Overlord DNV-2", "contexts": ["inventoryweapons/ShipDataFactory.gdc", "scripts/ShipSelectScreen.gdc"]}
+{"source": "Overlord Matrix SIE-14", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Overseer CMD-3", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Oversized shield capacitors.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Paladin DNV-5", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Panopticon XR-15", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Paper-thin armor and minimal shielding.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Parallel firing circuits.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Passive Shield Regeneration (+17/s).", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Passive Shield Regeneration (+4/s).", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Perfect for cracking planetary crusts from orbit.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Perfectly balanced production model featuring the finalized T1S branding on its hull plating.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Phalanx FRG-4", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Phantom SB-3", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Planet Breaker ARC-2", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Planet Destroyer DNV-9", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Planetus Destructor DRV-11", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Power grid routed specifically for energy weapons.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Practically non-existent armor.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Proximity-fused shell that bursts above the surface into 6 fragments.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Ragnarok SIE-15", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Rapid-cycling 2 meter kinetic gun. Plain, dependable, chews through crust.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Rapid-fire point defense arrays.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Reaper of Cores ARC-2", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Reduced weapon hardpoints.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Relies entirely on wingmen to deal damage from the shadows.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Requires immense distance to build speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Requires keeping targets in sight to maintain pressure.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Revenant SB-4", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Sapphire Citadel CRS-11", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Satanicus ARC-9", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Scrap Baron CMD-4", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Scrapper MRF-3", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Sentinel Hive DRV-14", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Sentinel of Ruby CRS-10", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Serpentus CRS-8", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Shadow Swarm DRV-8", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Shield powered by four fusion cores.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "ShipDataFactory: unknown starter weapon id '%s'", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Short-burst thermal cutter. Melts a clean line into the surface.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Shroud XR-8", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "SIE", "contexts": ["inventoryweapons/ShipDataFactory.gdc", "scripts/ShipClassTraits.gdc", "scripts/ShipSelectScreen.gdc"]}
+{"source": "Single heavy 6 meter shell. Slow to reload but leaves a proper crater.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Single heavy guided torpedo. Drifts, ignites, then buries itself in the crust.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Singularity SB-10", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Skimmer FRG-10", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Slightly heavier hull plating than standard frigates.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Slow arcing shell. Digs in, then bursts into 10 fragments in every direction.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Slower top speed.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Sluggish beyond belief, but boasts 7 hardpoints.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Sluggish turning speed, but devastating forward-facing kinetics.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Small experimental frame generating volatile click-burst energy outputs.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Solaris DNV-7", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Solstice XR-10", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Sovereign DNV-6", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Sparrow FRG-3", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Spear of Colossus ARC-1", "contexts": ["inventoryweapons/ShipDataFactory.gdc", "scripts/ShipSelectScreen.gdc"]}
+{"source": "Spear XR-1", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Specialized in deep-planetary tunneling.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Specter MRF-5", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Standard issue production hull.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with +10 Credits.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with +11 Credits.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with +12 Credits.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with +15 Credits.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with +7 Credits.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with +8 Credits.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with 1 standard escort.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with 10 tiny stealth drones.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with 2 escort fighters to help screen incoming fire.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with 2 escort wingmen.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with 2 standard Wingmen.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with 3 oversized Wingmen.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with 3 wingmen that are exceptionally difficult to destroy.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with 3 wingmen.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with 4 standard Wingmen and flies extremely fast.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with 4 standard Wingmen.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with 4 standard wingmen.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with 5 highly aggressive wingmen.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with 5 Wingmen and 4 Point Defense Systems.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with 5 wingmen.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with 6 Fighter Wingmen.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with 6 wingmen to screen incoming fire.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with 6 wingmen.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with 7 Wingmen.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with 8 large wingmen.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with 8 standard wingmen.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with an overwhelming 10 wingmen to screen the main hull.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with one wingman.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Starts with two wingmen.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Stationary fortress architecture.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Storm Caller DNV-12", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Strong Frigate Fleet", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Suffers a -15% Ship Maneuverability penalty due to its sheer mass.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Suffers a -20% Max Hull penalty.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Suffers a severe -20% Ship Maneuverability penalty.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Suffers a severe -50% Max Shield penalty and has a very small size.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Suffers an innate -15% Max Hull penalty.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Suffers an innate -15% Max Shield penalty.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Suffers an innate -15% Ship Speed penalty.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Suffers an innate -20% Max Shield & -10% Max Hull penalty.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Suffers an innate -20% Ship Speed penalty.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Suffers severe innate penalties: -30% Ship Speed & -20% Maneuverability.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Super-heated internal core.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Super-heavy drone deployment matrix.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Super-heavy orbital platform.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Super-heavy vanguard chassis.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Swarm FRG-1", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "T1S Standard MRF-9", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Tachyon XR-13", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Talisman DRV-10", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Tectonic Weaver MRF-5", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Tether DRV-4", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "The absolute limit of sublight stealth engineering.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "The absolute pinnacle of Vanguard design.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "The absolute wall of the dreadnought line.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "The apex of the cruiser line, connecting devastating shield tech with escort synergy.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "The command ship itself suffers a massive -50% Weapon Damage penalty.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "The Deep Dark DRV-15", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "The End ARC-5", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "The namesake drone vanguard, carrying overwhelming numbers.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "The Solar Flare ARC-11", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "The terrifying pinnacle of industrial engineering.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "The ultimate multi-role capstone. An impossibly huge Capital Command Ship.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Titan MRF-8", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Tremendous beam damage, but suffers a 20% Slower Weapon Cooldown.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Trench Diver MRF-4", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Twin-tube guided missile rack. Slow launch, then homes in on the target.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Umbra DRV-5", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Unknown Class", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Unusually fast for a Vanguard.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Valiant Dawn CRS-3", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Vanguard command suite.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Vanguard CRS-2", "contexts": ["inventoryweapons/ShipDataFactory.gdc", "scripts/ShipSelectScreen.gdc"]}
+{"source": "Very high top speed, but very slow to get there.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Viper FRG-14", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Void Reaver DNV-14", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Void Stalker SB-13", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Vortex SB-9", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Warden Authority CMD-6", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Wasp FRG-6", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Whisper SB-6", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Wide hit profile.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "World Engine DRV-7", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Worldbreaker SIE-4", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Wraith SB-1", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Zephyr FRG-12", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Zero shielding, but possesses innate 85% Total Damage Reduction.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "Zero shielding.", "contexts": ["inventoryweapons/ShipDataFactory.gdc"]}
+{"source": "%s TEAM WINS", "contexts": ["net/hooks/MainControllerNet.gdc"]}
+{"source": "[color=#00ff88]Highscore submitted![/color]\nTotal Planet Killer score this run: [b][color=#ffaa00]%s[/color][/b]", "contexts": ["net/hooks/MainControllerNet.gdc", "scripts/MainController.gdc"]}
+{"source": "[color=#ffaa00]Retirement payout:[/color] %d run cores x %s = [b][color=#ffaa00]%d[/color][/b] cores [color=#55ff55](+%d bonus)[/color]   Total Planet Cores: [color=#ffaa00]%s[/color]", "contexts": ["net/hooks/MainControllerNet.gdc", "scripts/MainController.gdc"]}
+{"source": "Center/ContinueButton", "contexts": ["net/hooks/MainControllerNet.gdc", "scripts/MainController.gdc"]}
+{"source": "Center/RetireButton", "contexts": ["net/hooks/MainControllerNet.gdc", "scripts/MainController.gdc"]}
+{"source": "Center/RetireLabel", "contexts": ["net/hooks/MainControllerNet.gdc"]}
+{"source": "DEFEAT", "contexts": ["net/hooks/MainControllerNet.gdc"]}
+{"source": "Depth Reached: %d   Total planets destroyed: %d   Total Run Damage: %s", "contexts": ["net/hooks/MainControllerNet.gdc", "scripts/MainController.gdc"]}
+{"source": "Display", "contexts": ["net/hooks/MainControllerNet.gdc", "scripts/MainController.gdc"]}
+{"source": "DRAW", "contexts": ["net/hooks/MainControllerNet.gdc"]}
+{"source": "ENEMY SHIP DESTROYED", "contexts": ["net/hooks/MainControllerNet.gdc"]}
+{"source": "Fleet retired with honors after destroying %s.", "contexts": ["net/hooks/MainControllerNet.gdc", "scripts/MainController.gdc"]}
+{"source": "Fleets this fight: Player 1 %d wingmen (%d with their own weapon), Player 2 %d wingmen (%d with their own weapon)", "contexts": ["net/hooks/MainControllerNet.gdc"]}
+{"source": "HOST", "contexts": ["net/hooks/MainControllerNet.gdc"]}
+{"source": "NetCoopPlayer%d", "contexts": ["net/hooks/MainControllerNet.gdc"]}
+{"source": "NEW_ACHIEVEMENT_1_4", "contexts": ["net/hooks/MainControllerNet.gdc", "scripts/MainController.gdc"]}
+{"source": "Next retirement multiplier: [color=#ffaa00]%s[/color]", "contexts": ["net/hooks/MainControllerNet.gdc", "scripts/MainController.gdc"]}
+{"source": "Nobody survived", "contexts": ["net/hooks/MainControllerNet.gdc"]}
+{"source": "Player 1", "contexts": ["net/hooks/MainControllerNet.gdc", "scripts/MainController.gdc"]}
+{"source": "Player 2's fleet: %d wingmen", "contexts": ["net/hooks/MainControllerNet.gdc"]}
+{"source": "Player 2's seat is empty: parked until a friend takes it", "contexts": ["net/hooks/MainControllerNet.gdc"]}
+{"source": "Returning to the lobby ...", "contexts": ["net/hooks/MainControllerNet.gdc"]}
+{"source": "Returning to the Versus menu ...", "contexts": ["net/hooks/MainControllerNet.gdc"]}
+{"source": "Run Retired  -  Mission Complete", "contexts": ["net/hooks/MainControllerNet.gdc", "scripts/MainController.gdc"]}
+{"source": "TEST MATCH  -", "contexts": ["net/hooks/MainControllerNet.gdc"]}
+{"source": "The host decides whether to retry - you'll follow them", "contexts": ["net/hooks/MainControllerNet.gdc"]}
+{"source": "Versus test: enemy ship %d HP, %d guns (%s), fire range %d", "contexts": ["net/hooks/MainControllerNet.gdc"]}
+{"source": "Versus test: enemy ship destroyed", "contexts": ["net/hooks/MainControllerNet.gdc"]}
+{"source": "Versus test: our flagship was destroyed", "contexts": ["net/hooks/MainControllerNet.gdc"]}
+{"source": "Versus: fleets placed (RED left of the station, BLUE right of it)", "contexts": ["net/hooks/MainControllerNet.gdc"]}
+{"source": "VICTORY", "contexts": ["net/hooks/MainControllerNet.gdc"]}
+{"source": "Waiting for the host ...", "contexts": ["net/hooks/MainControllerNet.gdc"]}
+{"source": "WARNING: couldn't find TransitionManager._on_encounter_ready - players won't wait for each other in warp", "contexts": ["net/hooks/MainControllerNet.gdc"]}
+{"source": "Warp in: P1 %s (%.0f from the planet), P2 %s (%.0f) - this PC used %s, start %.0f from the planet, far adds %.0f", "contexts": ["net/hooks/MainControllerNet.gdc"]}
+{"source": "YOUR FLAGSHIP WAS DESTROYED", "contexts": ["net/hooks/MainControllerNet.gdc"]}
+{"source": "Shields Down", "contexts": ["net/hooks/PlanetIntegrityHUDNet.gdc"]}
+{"source": "TEST MATCH - DESTROY THE ENEMY SHIP", "contexts": ["net/hooks/PlanetIntegrityHUDNet.gdc"]}
+{"source": "VERSUS - DESTROY THE %s TEAM", "contexts": ["net/hooks/PlanetIntegrityHUDNet.gdc"]}
+{"source": "Warp Jammer", "contexts": ["net/hooks/PlanetIntegrityHUDNet.gdc", "scripts/GameGlossary.gdc"]}
+{"source": "⚠ Host's Shields Down", "contexts": ["net/hooks/PlanetIntegrityHUDNet.gdc"]}
+{"source": "⚠ Shields", "contexts": ["net/hooks/PlanetIntegrityHUDNet.gdc"]}
+{"source": "%s  -  %s  -  each operative's best run in this class", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "%s bound to %s. %s is now unbound.", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "%s bound to %s. Remember to save.", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "%s unbound. Remember to save.", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "[cell][color=#aaaaaa]Current Retire Run Bonus [/color][/cell][cell][right][b][color=#ffaa00]%s[/color][/b][/right][/cell]", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "[cell][color=#aaaaaa]New Ships Unlocked [/color][/cell][cell][right][b]%s[/b][/right][/cell]", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "[color=#aaaaaa][font_size=14]TOTAL GALACTIC PLANET KILLER SCORE[/font_size][/color]", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "ALL", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "ALL SHIPS  -  each operative's best run in any hull", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "co-op run", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Co-op: Most Planets Destroyed", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "ControlsOverlay", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "CopyrightLabel", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Couch co-op: Player 1 = keyboard + mouse, Player 2 = controller. Works over Steam Remote Play Together.", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "CursorColorRow", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "CursorColorSlider", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "CursorSizeRow", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "CursorSizeSlider", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "CursorSpeedRow", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Defeats by Boss Planets", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Defeats by Elite Bosses", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Defeats by Elite Planets", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Defeats by Normal Planets", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Defeats by Raid Planets", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Defeats by Stronghold Planets", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Defeats by Warp Jammers", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Demo Build", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Dev Build", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Establishing secure connection to Steam Network...", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Full Version", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Highest Flagship Critical Hit Dealt", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Highest Flagship Single Hit Dealt", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Highest Wingman Single Hit Dealt", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Listening for %s...", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "LoadingVersionLabel", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Local Operative", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "MarginContainer/Label", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Most Planets Destroyed", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "No %s runs logged yet. Be the first.", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "OptionsHolder", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Player %d: %s", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Playtest Build", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "RANK INSIGNIA", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "ResumeCoopButton", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Sector Depth:", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "SHIPS USED (P1 / P2)", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Steam", "contexts": ["scripts/DynamicMainMenu.gdc", "scripts/MinimalPauseMenu.gdc"]}
+{"source": "This active %s is from an older version of the game.\nAttempting to load it may result in a crash, though some saves will still work fine.", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "TopBar", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Total Planet Killer Score", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "UILayer/MainMenuUI/VBoxContainer/ResumeCoopButton", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "UILayer/MainMenuUI/VBoxContainer/StartCoopButton", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Unknown Operative", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "Unknown Ship", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "VersionLabel", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "VolumeContainer", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "© 2026 Talisman One Studio. All Rights Reserved.", "contexts": ["scripts/DynamicMainMenu.gdc"]}
+{"source": "+%d Max Hull (%d CR)", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "+%d Max Shield (%d CR)", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "[center]%s is [color=%s]Forged[/color].\n\nIt has received all %d upgrades and cannot be upgraded any further.[/center]", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "[center]Purchase %s for %s?[/center]", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "[center]Sell %s for %s?[/center]", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "[color=%s][b]FORGES on the final upgrade: +%d%% %s.[/b]\nA Forged item cannot be upgraded again.[/color]", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "[color=%s]Upgrades after this: %d / %d[/color]", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "Buy (", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "Buy (%d CR)", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "Credits:", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "Forge (%d CR)", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "Forged %s.", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "Hull at Maximum", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "module effect", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "Not enough credits - you have %d CR, this costs %d CR.", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "Refresh Items (", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "Repair Hull (", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "Sell (+%d CR)", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "SellConfirmDialog", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "ShopConfirmPanel", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "this item", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "Upgrade %s [b]x%d[/b] (Level %d -> [b]%d[/b]) for %s?", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "Upgrade %s to [b]Level %d[/b] for %s?", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "Upgrade (%d CR)", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "Upgrade x%d & Forge (%d CR)", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "Upgrade x%d (%d CR)", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "UpgradeConfirmDialog", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "You can afford x%d.", "contexts": ["scripts/GalacticShopOverlay.gdc"]}
+{"source": "\"WARNING: ... DETECTED\". Some planets past depth 2 have a special defense theme that changes how their weapons behave.", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "A \"Cursed\" artifact core has twice the normal stat budget but one guaranteed penalty, such as less speed, slower cooldown, less hull or less shield. Read the red line before equipping.", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "A procedurally generated weapon or core with an unusual name and combination of effects. Its strength comes from the depth it dropped at instead of a rarity multiplier. Some artifact cores are Active.", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "A rare constructed world that appears from depth %d. It only counts as destroyed once it is almost completely broken apart (%s Integrity instead of %s), and loose chunks don't end the fight early. To make up for it, it's smaller than a Stronghold and pays a little more. Late in the fight its crust starts setting off Chain Reactions.", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "A ring of rotating energy segments that blocks your shots. Break segments to open gaps. Destroyed segments never return; if \"Recharge Online\" is shown, damaged segments heal after a few seconds without being hit. Shield-bypassing weapons (Phase Torpedo, The Core Eater) fly straight through.", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "A wingman fires its equipped weapon at %s damage and %s fire rate of what the flagship would get, before Fleet bonuses. No wingman fires more than %d shots per second. Unarmed wingmen use a basic cannon and missile.", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "active ability activate aegis bulwark ablative overdrive", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "aim turret fixed forward mount", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "artifact alien procedural", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "artificial constructed fully destroyed", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Artificial Planet", "contexts": ["scripts/GameGlossary.gdc", "scripts/MainController.gdc"]}
+{"source": "bays capacity slots wingman", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "beam cycle duration", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "beam laser strike telegraph", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "beam pulse cutting laser discharge", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Bigger blasts for every weapon that explodes on impact: projectiles and missiles hit harder, while beams are unaffected. It stacks with Weapon, Projectile and Missile Damage like any other damage bonus and shares their diminishing returns.", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "blockade battleship", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Bonuses of the same kind add together rather than multiply. Damage, hull, shield, heat and bore bonuses grow at full value at first, then each extra bonus is worth less. One module can roll at most about +%s on a stat, so more power usually means more slots.", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "bore tunnel", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "bore tunnel penetration drill deep", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "boss elite boss", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "bounce ricochet skip", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "burst volley", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "cannon shell", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "charge windup", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "circuit rune permanent", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "class trait fdn crs sie sb xr lr cmd dnv mrf drv frg arc", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Co-op runs scale planets up: about %s more defenses, tougher crust (×%s), and an extra enemy ship wherever there are any.", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "collision crash ram", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "common uncommon rare epic legendary tier", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Common, Uncommon, Rare, Epic, Legendary, then the special Alien Artifact, Extinction and Supernova tiers. Higher rarity weapons hit harder (a Legendary removes about 3× the rock of a Common), and rarer drops become more common the deeper you go.", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Cooldown is the wait between shots. Cooldown Speed bonuses shorten it. One module can cut cooldown by at most 25%%, the total can't go below %s of the base, and no weapon slot fires faster than %d volleys per second.", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "coop co-op multiplayer", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "credits cr money galactic", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Crit Chance is the odds that a shot lands a critical hit. A crit carves a bigger crater: by default it hits ×%s as hard, and Crit Damage adds to that (with diminishing returns past +200%%).", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "critical crit", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "crust toughness armor reduction depth", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "curse penalty negative", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Cuts incoming damage by a percentage. [b]Shield DR[/b] protects shields, [b]Hull DR[/b] protects hull, and [b]Damage Reduction[/b] (total) protects both. Total and layer DR combine, but the combined reduction on either layer can never exceed %s.", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Damage Reduction", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Deeper planets have tougher crust. From depth %d, a growing share of every crater simply doesn't land: by depth 30 only about half does, by depth 50 about a fifth. Past depth 70 the star map shows \"Planet Armor ×N\", and toughness keeps compounding every jump. Tiny hits on very deep planets can carve nothing at all. Your damage to planetary shields is reduced the same way.", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "depth sector jump", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "dmg per hit avg", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "dps damage per second", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "dr damage reduction resist", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Elite", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "enemy ship interceptor battleship rival destroyer", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Every weapon is a [b]Projectile[/b], a [b]Beam[/b] or a [b]Guided Missile[/b], and the class decides which damage bonus applies: Projectile Damage, Beam Damage or Missile Damage. Unguided rocket pods count as projectiles. On item icons a square frame means projectile, a circle means beam, a triangle means guided missile and a hexagon means core.", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "explosion size blast radius demolition", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "extinction supernova rainbow", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "fire rate reload cd", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "flagship player ship", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "flak burst", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "fleet wingman bonus", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "From depth 16, some planets show \"Deals +N% more damage to wingmen\". Their defenses hit your escorts harder but your flagship normally.", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "fusion fused duplicate resonance", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "gravity mortar", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "guided homing seeker missile torpedo swarm toggle target", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "health pixel", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "heat incendiary melt", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "How fast your ship flies and turns. Speed bonuses stack with each other; penalties only slow your hull's stock speed, so one cursed item can't erase your whole speed build.", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "How hot the planet's rock is. Weapons deposit heat into the terrain where they hit. Hot rock goes soft and flows like lava, sagging into craters and dripping down tunnel walls, while cold rock stays rigid. [b]White-hot[/b] is maximum heat, [b]red/orange[/b] is medium and still flowing, and [b]dark/black[/b] is fully cooled and solid again. Very hot rock leaves a charred black scorch mark as it cools. Heat does not remove planet HP on its own, but it does add to damage against enemy ships and planetary shields.", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "hull armor health hp", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "impact hole radius", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "inner cannons inside tunnel", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Items marked \"(Active)\" do nothing until you trigger them with their slot number key or the [b]Activate Items[/b] key. They give a temporary boost (shield burst, extra hull, speed, damage, more shots) for their Duration, then go on cooldown. Bonus hull from an active is a temporary buffer, not a repair, and disappears when it expires.", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "lethality fire rate damage multiplier", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "level lvl stars", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "machine gun mg bullets", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "megaton gigaton yield", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "melt molten lava incendiary glow white hot temperature scorch", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "mine orbital", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "missile silo homing", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "module core perk item", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Multiplies how many shots each trigger pull fires. Bonuses from every source are added together and then hit heavy diminishing returns, topping out at ×%s no matter how much you stack.", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "next previous wingman control transfer", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "On weapon cards, damage means planet HP removed per hit. Tooltips, reward cards and the numbers in battle all use the same model, so the prediction matches the result. A range like \"120 - 180\" means shot size is rolled per hit; \"(Avg)\" marks an averaged value.", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "orb core planet cores", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "pd point defense interceptor missile", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "phase penetrator depth charge ignores terrain shield bypass core eater", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "planet cores unlock meta", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Planet guns fire from points on the surface that can see you. There are no individual turrets to destroy; the number on the star map is how many shots of that type can be in the air at once. Defenses hold fire for the first moment of a fight, and a sparkle on the surface warns that a shot is coming.", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "planet health hp station destroyed", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "planet level enemy fleet level raid level difficulty", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Planetary Shield", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "projectile beam missile type kinetic laser icon frame", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "proximity airburst flak fuse", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "radioactive molten fill", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Raid Planet", "contexts": ["scripts/GameGlossary.gdc", "scripts/MainController.gdc"]}
+{"source": "rally right click command move", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "range km", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Re-roll Rewards", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "regen regeneration recharge", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "repair shop fix", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "reroll re-roll", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "retire end run cash out", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Retire Run", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "salvage bonus drop", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Salvage Recovered", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "score rank leaderboard", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "sell upgrade bin", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "shield barrier", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "shield matrix segments recharge", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Shield points restored per second, even while you are under fire. \"Shield Regen (%%)\" restores a share of your max shields instead, capped at %s of max per second.", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Shields", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "shop black market store", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "shots replicator multishot", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "shrapnel fragments cluster shatter", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "size radius px", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "skip salvage", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Small automatic turrets on your ship that shoot down incoming [b]enemy missiles[/b]. Each zap has a 30% chance to destroy its target. PD ignores bullets, shells, beams and mines. [b]PD Scan Range[/b] is how far they look, [b]PD Cooldown[/b] is the wait between zaps (lower is better), and [b]Point Defense Systems[/b] adds more turrets.", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Small permanent stat bonuses (a few percent damage, hull, cooldown and so on), one for every 2 ships you unlock. Each new Circuit rolls slightly stronger than the one before it, up to %s stronger for your latest ones. They apply to every run. Your rank decides how many can be active at once, and Planet Cores can re-roll them (a re-rolled Circuit keeps its place in the order).", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Speed matters because crater size and tunnel depth are set by how fast a shot is going when it [i]hits[/i], not when it leaves the barrel. Very fast impacts also blow a second burst at the end of their tunnel. Planet gravity, atmosphere drag, rocket motors and braking thrusters all change the impact speed.", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "speed thrust maneuverability turn agility", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "stacking cap soft cap pool", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Star Map", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "sticky adheres mine fuse", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "storm warning detected", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Stronghold", "contexts": ["scripts/GameGlossary.gdc", "ui/StarMapController.gdc"]}
+{"source": "Surface Defenses", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "survival chance estimate", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Swap out the cards on a reward screen for new ones. You get %d re-rolls per run, shared across every reward screen (Multirole Frames get more).", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "tractor pull", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "treasure loot", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "Treasure Planet", "contexts": ["scripts/GameGlossary.gdc", "scripts/MainController.gdc"]}
+{"source": "turret guns glint warning", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "unknown signal classified cloaked hidden", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "upgrade forge forged +n", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "velocity speed muzzle hypersonic", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "volatile chain reaction explosion artificial", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "volley spread salvo cone multi shot", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "warp jammer station interceptor", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "wingman damage fire rate unarmed", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "wingman damage planet modifier", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "wingman escort drone fleet", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "yield credits estimate", "contexts": ["scripts/GameGlossary.gdc"]}
+{"source": "%d Planet Defense ships tracked your warp from the last planet, warp signatures detected", "contexts": ["scripts/MainController.gdc"]}
+{"source": "%d Pursuing Enemy Ships Detected.", "contexts": ["scripts/MainController.gdc"]}
+{"source": "%s Command Transferred to Wingman %d", "contexts": ["scripts/MainController.gdc"]}
+{"source": "%s flagship destroyed.", "contexts": ["scripts/MainController.gdc"]}
+{"source": "%s flagship destroyed. Emergency command transferred to a surviving wingman.", "contexts": ["scripts/MainController.gdc"]}
+{"source": "%s Flagship Downed", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[  PLANET DESTROYED  ]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[  STATION DESTROYED  ]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[ CTRL + C ] Copy report to clipboard", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[ CTRL + C ] Copy run log to clipboard", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[b]Wingman %d[/b]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[center][color=#ffd700][b]Congratulations on a successful planet killing mission[/b][/color],", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#55ff55](+%d bonus)[/color][/center]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#55ff55][i]Earned %s additional credits from destroying enemy planet defense ship[/i][/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#666666](runs retired: %d, next: %s)[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Average DPS:[/color] [color=#ffff88]%s[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Battle Duration:[/color] [color=#ffffff]%s[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Biggest Crit Dealt:[/color] [color=#ffaa00]%s[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Biggest Hit Dealt:[/color] [color=#ffff77]%s[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Biggest Wingman Hit:[/color] [color=#77ff77]%s[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Cores Extracted This Run:[/color] %d", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Credits Earned:[/color] [color=#55ff55]+%s[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Credits From Enemy Ships:[/color] [color=#55ff55]%s[/color] [color=#666666](team total, split above)[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Credits Remaining:[/color] [color=#55ff77]%s[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Current Credits:[/color] [color=#55ff77]%s[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Damage Dealt:[/color] [color=#ffff88]%s[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Damage Tanked:[/color] [color=#ff7777]%s[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Defense Ships:[/color] [color=white]%d[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Depth Reached:[/color] %d", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Depth:[/color] [color=white]%d[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Elite / Boss / Elite Boss / Raid:[/color] %d / %d / %d / [color=#ff4444]%d[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Enemy Ships Destroyed:[/color] [color=#ffffff]%s[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Final Score:[/color] [color=#ffd700]%s[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Hull Remaining:[/color] [color=#88ff99]%s (%.0f%%)[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Largest Hit Taken:[/color] [color=#ff8888]%s[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Max Hull:[/color] %s", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Max Shield:[/color] %s", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Permanent Hull Damage:[/color] [color=#55ff55]None — ARC dry dock repaired hull to full[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Permanent Hull Damage:[/color] [color=#ff4444]%s[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Planet Cores Extracted:[/color] [color=#ffaa00]%d[/color] [color=#666666](Total: %s)[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Planetary Mass Destroyed:[/color] %s", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Planets Destroyed:[/color] %d", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Player 2 Hull Damage:[/color] [color=#55ff55]None — ARC dry dock repaired hull to full[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Player 2 Hull Damage:[/color] [color=#ff4444]%s[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Player 2 Hull Damage:[/color] [color=#ff4444]Flagship destroyed[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Retire now:[/color] [color=#ffffff]%d[/color] run cores [color=#aaaaaa]->[/color] [color=#ffaa00][b]%d[/b][/color] cores", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Retirement Bonus Cores:[/color] [color=#55ff55]+%d[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Run Planet Cores:[/color] [color=#ffaa00]%d[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Run Planets Destroyed:[/color] [color=white]%d[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Run Seed:[/color] %d", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Runs Retired:[/color] %d  [color=#aaaaaa]Next Multiplier:[/color] [color=#ffaa00]%s[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Surface Defenses:[/color] [color=white]%d[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Target:[/color] [color=#ffffff]%s[/color] (%s)%s", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Total Damage Dealt:[/color] %s", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Total Planet Cores:[/color] [color=#ffaa00]%s[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Wingmen Surviving:[/color] [color=#88ff99]%d / %d[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#aaaaaa]Your current multiplier:[/color] [color=#ffaa00][b]%s[/b][/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#ff5533]%d enemy ship%s tracked the fleet's warp[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#ff7777](%s Dmg)[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#ffaa00]%s the amount of planet cores[/color] you collected during this run,", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#ffd700]Salvage Recovered:[/color] %s [color=#ffffff]added to cargo hold[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#ffd700]Salvage recovered:[/color] %s pulled from the wreckage of %s.", "contexts": ["scripts/MainController.gdc"]}
+{"source": "[color=#ffd700]Treasure Extracted:[/color] [color=#ffffff]%d rare modules added to cargo hold[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Artificial planet", "contexts": ["scripts/MainController.gdc"]}
+{"source": "AUTO-FIRE DISENGAGED", "contexts": ["scripts/MainController.gdc"]}
+{"source": "AUTO-FIRE ENGAGED", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Battle Duration: %s", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Biggest Crit Dealt: %s", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Biggest Hit Dealt: %s", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Biggest Wingman Hit: %s", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Boss planet", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Boss Planet", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Capital dry dock restored Player 2's flagship to full hull.", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Capital dry dock restored the flagship to full hull.", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Center", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Command Transferred to Wingman", "contexts": ["scripts/MainController.gdc"]}
+{"source": "ContinueButton", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Credits Earned: +%s", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Credits From Enemy Ships: %s (team total, split above)", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Damage Tanked: %s", "contexts": ["scripts/MainController.gdc"]}
+{"source": "DEMO CONCLUDED\nEven though you were destroyed, you reached the final planet!\nThank you for playing. Try another run!", "contexts": ["scripts/MainController.gdc"]}
+{"source": "DEMO RUN COMPLETE", "contexts": ["scripts/MainController.gdc"]}
+{"source": "DpsMeter", "contexts": ["scripts/MainController.gdc"]}
+{"source": "DpsPanel", "contexts": ["scripts/MainController.gdc"]}
+{"source": "each time you retire a run this multiplier increases by 25%.", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Earned %s additional credits from destroying enemy planet defense ship", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Elite Boss planet", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Elite Boss Planet", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Elite planet", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Elite Planet", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Enemy Ships Destroyed: %s", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Flagship Destroyed", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Flagship Downed", "contexts": ["scripts/MainController.gdc"]}
+{"source": "FleetRallyMarker", "contexts": ["scripts/MainController.gdc"]}
+{"source": "GameOverLayer", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Looted %d valuable modules from the Treasure planet core.", "contexts": ["scripts/MainController.gdc"]}
+{"source": "MainController: failed to change scene to loadout (err=%s)", "contexts": ["scripts/MainController.gdc"]}
+{"source": "MainController: loadout_scene is not assigned.", "contexts": ["scripts/MainController.gdc"]}
+{"source": "MainController: no run loadout when granting loot; creating one.", "contexts": ["scripts/MainController.gdc"]}
+{"source": "MainController: Treasure planet destroyed at depth %d but no loot could be generated.", "contexts": ["scripts/MainController.gdc"]}
+{"source": "NEW_ACHIEVEMENT_1_5", "contexts": ["scripts/MainController.gdc"]}
+{"source": "NEW_ACHIEVEMENT_1_6", "contexts": ["scripts/MainController.gdc"]}
+{"source": "NEW_ACHIEVEMENT_1_7", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Permanent Hull Damage: %s", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Planet Center", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Planet Cores Extracted: %d (Total: %s)", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Planet Defense ship tracked your warp from the last planet, warp signature detected", "contexts": ["scripts/MainController.gdc"]}
+{"source": "PlanetCenterMarker", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Player", "contexts": ["scripts/MainController.gdc", "scripts/MinimalPauseMenu.gdc", "ui/DpsMeter.gdc"]}
+{"source": "PLAYER 1 SILENT RUNNING — UNDETECTED FOR %d SECONDS", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Player 2", "contexts": ["scripts/MainController.gdc"]}
+{"source": "PLAYER 2 SIGNATURE DETECTED — DEFENSES ENGAGING", "contexts": ["scripts/MainController.gdc"]}
+{"source": "PLAYER 2 SILENT RUNNING — UNDETECTED FOR %d SECONDS", "contexts": ["scripts/MainController.gdc"]}
+{"source": "PlaytestCompleteLayer", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Raid planet", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Retire Run  (%s Cores)", "contexts": ["scripts/MainController.gdc"]}
+{"source": "RetireButton", "contexts": ["scripts/MainController.gdc"]}
+{"source": "RetireLabel", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Retiring a run will submit scores and stats to your rank.", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Retry Run", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Slot %d: [color=#555555]Empty[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Slot %d: [color=white]%s[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Slot %d: [color=white]%s[/color]%s", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Storm Modifier: %s", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Stronghold planet", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Stronghold Planet", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Submit Feedback or Report a Bug", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Successfully navigated and survived a %s.", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Target: %s (%s)", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Thank you for playing the Planet Killer demo!\nIf you enjoyed it please add the game to your wishlist and/or submit some feedback!\nYou can return to the Main Menu to try another run.", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Title", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Traveled to %s %s and destroyed it. Total planets destroyed: %d", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Traveled to %s %s, flagship downed but fleet destroyed %s. Total planets destroyed: %d", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Treasure Extracted: %d rare modules added to cargo hold", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Treasure planet", "contexts": ["scripts/MainController.gdc"]}
+{"source": "VictoryLayer", "contexts": ["scripts/MainController.gdc"]}
+{"source": "VictoryOverlay", "contexts": ["scripts/MainController.gdc"]}
+{"source": "WARNING: OUT OF COMBAT ZONE\nReturn to Battlefield: %d m", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Warp Jammer Station", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Warp Jamming Station", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Wingman %d", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Wingman Debug: Player ship texture was null.", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Wingman: Player ship texture was null.", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Wingmen: Player ship texture was null.", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Wishlist Game", "contexts": ["scripts/MainController.gdc"]}
+{"source": "You can choose to continue your run and retire later after destroying a planet.", "contexts": ["scripts/MainController.gdc"]}
+{"source": "you can use the [color=#ffaa00]Retire Run[/color] button to end your run now and gain", "contexts": ["scripts/MainController.gdc"]}
+{"source": "• Core: [color=#555555]Empty[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "• Core: [color=white]%s[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "• Wep: [color=#888888]Standard Laser[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "• Wep: [color=white]%s[/color] [color=#ff7777](%s Dmg)[/color]", "contexts": ["scripts/MainController.gdc"]}
+{"source": "⚠ %s FLAGSHIP DESTROYED — COMMAND TRANSFERRED", "contexts": ["scripts/MainController.gdc"]}
+{"source": "Loadout", "contexts": ["scripts/MinimalPauseMenu.gdc"]}
+{"source": "ShipSelect", "contexts": ["scripts/MinimalPauseMenu.gdc"]}
+{"source": "Target: %s\n[Z/X] Cycle | [C] Reset", "contexts": ["scripts/MinimalPauseMenu.gdc"]}
+{"source": "Target: Player", "contexts": ["scripts/MinimalPauseMenu.gdc"]}
+{"source": "%d%% chance to completely ignore any incoming damage instance.", "contexts": ["scripts/ShipClassTraits.gdc"]}
+{"source": "%d%% weapon cooldown reduction on all flagship weapons.", "contexts": ["scripts/ShipClassTraits.gdc"]}
+{"source": "Bombardment platforms shoot best from a fixed mount. While the flagship is neither thrusting nor turning, every projectile it fires leaves the barrel %d%% faster. Any thrust or turn input on the frame the shot fires cancels the bonus for that shot. Their damage-control crews also work under fire: the flagship repairs a flat %s hull per second for as long as the battle lasts, closing up scorched and breached plating as it goes. Repairs stop once the target is destroyed, never exceed maximum hull, and whatever was restored carries over to the next planet.", "contexts": ["scripts/ShipClassTraits.gdc"]}
+{"source": "Capital command ships carry their own repair yards. After every battle the flagship's hull is restored to full, so hull damage never carries over between planets.", "contexts": ["scripts/ShipClassTraits.gdc"]}
+{"source": "Cruiser reactors are tuned for shield throughput. The flagship gains a flat +%d shield regeneration per second on top of any regeneration from modules, perks, or hull innates.", "contexts": ["scripts/ShipClassTraits.gdc"]}
+{"source": "Dedicated tactical uplinks keep the fleet responsive. The right-click wingman rally command has no cooldown, so the fleet can be repositioned as often as the situation demands. The escorts also run interference for the flagship: every incoming damage instance has a flat %d%% chance to be taken in full by a random living wingman instead — no shield loss, no hull loss for the flagship. With no wingmen left in the fight, the flagship takes every hit normally.", "contexts": ["scripts/ShipClassTraits.gdc"]}
+{"source": "Drone carriers synchronise their escorts' firing cycles. All wingmen gain a flat +%d%% fire rate for the whole run.", "contexts": ["scripts/ShipClassTraits.gdc"]}
+{"source": "DRV", "contexts": ["scripts/ShipClassTraits.gdc", "scripts/ShipSelectScreen.gdc"]}
+{"source": "FDN", "contexts": ["scripts/ShipClassTraits.gdc", "scripts/ShipSelectScreen.gdc"]}
+{"source": "Frigate crews strip every wreck they pass. Every planet destroyed and every enemy ship destroyed pays out +%d additional credit.", "contexts": ["scripts/ShipClassTraits.gdc"]}
+{"source": "Layered armour belts and redundant compartments mean not every hit finds something vital. Each incoming damage instance has a flat %d%% chance to be ignored entirely — no shield loss, no hull loss.", "contexts": ["scripts/ShipClassTraits.gdc"]}
+{"source": "Low-signature hulls slip in before the enemy knows what has arrived. For the first %d seconds after dropping out of warp, no enemy ship or planetary defense will target or aim at the flagship. Stray fire can still hit you, and wingmen are not covered.", "contexts": ["scripts/ShipClassTraits.gdc"]}
+{"source": "Modular frames pull from a wider parts catalogue. Runs started in a Multirole Frame begin with %d reward re-rolls instead of the standard %d.", "contexts": ["scripts/ShipClassTraits.gdc"]}
+{"source": "No class trait has been recorded for this classification.", "contexts": ["scripts/ShipClassTraits.gdc"]}
+{"source": "Unproven prototype systems run hot. All flagship weapons have their cooldown reduced by a flat %d%%, stacking multiplicatively with other cooldown modifiers.", "contexts": ["scripts/ShipClassTraits.gdc"]}
+{"source": "Vanguards refuse to die on the first breach. Once per battle, damage that would destroy the flagship instead leaves it at 1 hull and makes it invulnerable for %d seconds. When the timer ends the flagship can take damage — and die — normally.", "contexts": ["scripts/ShipClassTraits.gdc"]}
+{"source": "%+.0f%% Cooldown", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "%+.0f%% Range", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "(Locked)", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "(no controller detected - plug one in for Player 2)", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "(Range:", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "(Rank 50: 2, Rank 100: 3, and so on).", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[b][font_size=22]Flagship Class Traits[/font_size][/b]  [color=#9aa4b2][i]Each classification grants one unique combat trait. Traits apply to your flagship only.[/i][/color]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[b]Fleet Capacity:[/b] [color=", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[b]Point Defense:[/b] [color=", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[cell][b]Current Planet Cores:[/b][/cell] [cell][color=#ffaa44]%d[/color][/cell]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[cell][b]Re-Roll Cost:[/b][/cell] [cell][color=#ff4444]-%d[/color][/cell]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[cell][b]Remaining Balance:[/b][/cell] [cell][color=#aaddff]%d[/color][/cell]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[cell][b]Unlock Cost:[/b][/cell] [cell][color=#ff4444]-%d[/color][/cell]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[center][b][font_size=20]Confirm Circuit Re-Roll[/font_size][/b][/center]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[center][b][font_size=20]Confirm Ship Authorization[/font_size][/b][/center]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[center][b]Circuit[/b][/center]\n[color=#aaddff]%s: %s[/color]%s%s", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[center][color=#44ffaa][b]Wishlist on Steam to Unlock![/b][/color][/center]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[center][color=#ff4444][b]Locked for Demo[/b][/color][/center]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[center][color=#ff4444][b]Prerequisite Ship Required[/b][/color][/center]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[center][color=#ff4444][b]Ship Locked[/b][/color][/center]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[center][color=#ffaa44][b]Cost: %d Planet Cores[/b][/color][/center]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[center][url=%s][color=#ff4444][b]Prerequisite Ship Required (Click to View)[/b][/color][/url][/center]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[color=#44ff44][Equipped — click to unequip][/color]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[color=#aaaaaa][b]Class Trait[/b] [color=", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[color=#aaaaaa]Best Score:[/color] [color=#ffaa44][b]%s[/b][/color]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[color=#aaaaaa]Bosses Destroyed:[/color] [b]%d[/b]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[color=#aaaaaa]Max Depth:[/color] [b]%d[/b]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[color=#aaaaaa]Planets Destroyed:[/color] [b]%d[/b]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[color=#aaaaaa]Runs Deployed:[/color] [b]%d[/b]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[color=#aaaaaa]Runs Retired:[/color] [color=#ffaa00][b]%d[/b][/color]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[color=#aaddff](Circuits:", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[color=#ff4444][Click to Re-Roll for %d Cores][/color]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[color=#ffaa44][All %d Circuit slot(s) in use — unequip one first][/color]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[font_size=12][color=#8899aa]Next slot at Rank %d  (%d more rank%s)[/color][/font_size]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[font_size=13][color=#88aacc]OPERATIVE RANK[/color][/font_size]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[font_size=15]Active Circuits: [color=%s][b]%d / %d[/b][/color][/font_size]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "[i]Select a ship for tactical analysis.[/i]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "][b]Flagship Trait —", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "ACC", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Acceleration.\nForward thrust engine power.", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "AGI", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Agility.\nTurn speed and rotational handling.", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "ARC vessels are rare capital command ships, often one-of-a-kind builds. They are not standard fleet assets. Most are legendary hulls, experimental command arks, ancient restored warships, or singular superweapons built for a specific historical purpose.\n[color=#aaaaaa][i]In planet-killing procedure, an ARC ship is designed to eliminate multiple planets in one expedition. These ships often serve as the centerpiece of an entire campaign, carrying enough command authority, firepower, and symbolic weight to define the slice of galaxy where they are deployed.[/i][/color]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Are you sure you want to permanently unlock the [color=#6fd3ff]%s[/color]?", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Are you sure you want to re-roll this [color=#aaddff]%s[/color] circuit?", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "ATK", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Attack.\nTotal weapon hardpoints available.", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Braking.\nReverse thrust and stopping power.", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "BRK", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Co-op run. Player 1 (keyboard + mouse) picks first, then Player 2 (controller). Both players may use the Scroll-Wheel / sticks to zoom.", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Command Vessels are fleet coordination ships equipped with advanced tactical systems. They often direct escorts, drones, wingmen, or strike formations while maintaining battlefield awareness although due to their size and armament they can easily destroy smaller planets alone.\n[color=#aaaaaa][i]In planet-killing procedure, CMD ships act as the brain of an operation. They organize the attack, coordinate supporting vessels, and keep the destruction moving with military precision.[/i][/color]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Cruiser Frames are balanced military vessels built for flexible deployment. They are usually more nimble and shield focused, but they can adapt to many battlefield conditions and often serve as the reliable core of a strike formation. Cruisers easily defeat lesser planets due to their shields and medium weapon loadout.\n[color=#aaaaaa][i]In planet-killing procedure, a CRS is commonly used for patrol, escort, surface suppression, or direct attack when the situation is too dangerous for lighter craft but does not require a full capital hull.[/i][/color]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Dampening.\nResistance to linear drift.", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "DEF", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Defense.\nAggregated Hull integrity and Shield capacity.", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Deploy (Player 1)", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Deploy (Player 2)", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "DMP", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Dreadnought Vanguards are elite heavy assault ships designed to enter the most dangerous battles first. They combine capital-grade durability with offensive pressure and are usually reserved for major fleet actions or high-priority planetary targets.\n[color=#aaaaaa][i]In planet-killing procedure, a DNV leads the breach. If a planet has orbital defenses, hostile fleets, or layered resistance, the Vanguard is sent in to force the opening.[/i][/color]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Drone Vessels are built around autonomous craft, wingmen, remote weapons, or swarm systems. A DRV is rarely just one ship; it is often the center of a small moving fleet although larger drone carriers can easily dispatch planets alone.\n[color=#aaaaaa][i]In planet-killing procedure, DRV ships overwhelm planetary defenses through numbers, distraction, and distributed firepower. They are especially useful when a single flagship would be too easy to target.[/i][/color]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Experimental Variants are unstable, rare, or prototype vessels built around unconventional technology. Their systems may be unproven, overpowered, dangerous, or poorly understood.\n[color=#aaaaaa][i]In planet-killing procedure, XR ships are deployed for testing on smaller planets or in last ditch efforts. XR Ships commonly become new modern designs after success in battle and employ experimental loadouts and bonuses that can generally threaten any planet.[/i][/color]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Fleet Dreadnoughts are heavy combat vessels designed to survive sustained enemy fire while delivering overwhelming force. They are usually deployed at the center of an attack group, drawing attention, absorbing punishment, and maintaining pressure during long planetary assault operations. This is the bread and butter for destroying planets.\n[color=#aaaaaa][i]In planet-killing procedure, an FDN is often used to hold position near hostile worlds while lighter ships maneuver, screen, or exploit openings.[/i][/color]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Fleet.\nStarting capacity for escort wingmen.", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "FLT", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Frigates are smaller fleet vessels used for escort duty, scouting, harassment, and rapid response. They are lighter than cruisers but more flexible than many specialized ships.\n[color=#aaaaaa][i]In planet-killing procedure, FRG ships screen larger vessels, hunt weak targets, and keep pressure on exposed defenses while heavier ships focus on the planet itself although they are fast enough to easily evade fire and destroy smaller planets alone.[/i][/color]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Hull: %d | Shield: %d\nSlots: %d | Fleet: %d | PD: %d", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Innate Mods.\nNumber of built-in hardware modifiers.", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Long-Range Battery Ships specialize in standoff combat. They are designed to damage targets from a safer distance using missiles, artillery, beams, or other extended-range systems.\n[color=#aaaaaa][i]In planet-killing procedure, LR ships soften up planetary defenses before the main fleet commits. A well-positioned LR vessel can turn an approach into an execution.[/i][/color]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "MOD", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Modern planet-killer vessels are marked with short fleet classification codes. These codes identify the ship’s intended battlefield role, fleet purpose, and expected use during planetary destruction operations. You can use earned Planet Cores in battle in addition to raising your Planet Killer Score to unlock new more powerful and more specialized ships. We are always adding new ships and classifications so please refer back to this encyclopedia once we get more deliveries.", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Multirole Frames are modular vessels designed to support a wide range of weapons and mission profiles while holding their own. They are valued for flexibility and speed rather than pure specialization.\n[color=#aaaaaa][i]In planet-killing procedure, an MRF can adapt to whatever the target requires: direct attack, support fire, defense suppression, or opportunistic planet cracking. Multirole Vessels are used to destroy smaller and medium sized planets often.[/i][/color]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Planet Cores:", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Player 1 flies the %s. Player 2: move the amber cursor with the sticks, A to select.%s", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Player 1: Select your Planet Killer", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Player 2: Select your Planet Killer", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Point Defense PD", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "PRL", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Profile. Physical hitbox area.\n(Higher fills = larger target)", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Search ships, classes or traits (e.g. missiles, heat)...", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Ship Circuits are unlocked every 2 new ship unlocks and offer bonuses that grow slightly more powerful each time you unlock one (a re-rolled Circuit keeps its place in that order).", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Siege Platforms are purpose-built for cracking fortified planets, shielded installations, and hardened surface defenses. They usually favor heavy missiles, bombardment systems, or other weapons designed for sustained destruction. Maneuverability is low but these platforms excell at destroying planets.\n[color=#aaaaaa][i]In planet-killing procedure, a SIE vessel is brought in when the objective is simple: break the planet faster than it can fight back.[/i][/color]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "SPD", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Stealth Bombers are low-signature strike ships designed for ambush, precision attacks, and high-risk bombing runs. They are usually fragile compared to heavier ships, but their ability to deliver sudden damage makes them extremely dangerous. Most Stealth Bombers can easily destroy small and medium planets by themselves by avoiding defenses and using overwhelming firepower from the darkness of space.\n[color=#aaaaaa][i]In planet-killing procedure, SB vessels are used to eliminate critical defenses, strike weak points, or begin an attack before the enemy fleet fully understands what has arrived.[/i][/color]", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Swarm Frigate", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Top Speed.\nMaximum sublight velocity for evading attacks.", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "UIRoot", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Unclassified", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "UNINITIALIZED", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Unlock more ships to discover Circuits.", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Unlock Ship for %d Planet Cores", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Unlocked %d New Ship Circuit(s)!", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Unlocked Ship:", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Unlocking Disabled in Demo", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Utility.\nNumber of inherent passive hull traits.", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "UTL", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "WGN", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Wingman Scale.\nSize multiplier for deployed escorts.", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "Wraith Mk1", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "You start with 1 active Circuit slot — every %d Ranks grants 1 additional Circuit you can equip at the same time", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "• [color=", "contexts": ["scripts/ShipSelectScreen.gdc"]}
+{"source": "%d. %s: %s damage, %s DPS", "contexts": ["ui/DpsMeter.gdc"]}
+{"source": "%s  (%s DPS", "contexts": ["ui/DpsMeter.gdc"]}
+{"source": "%s DPS", "contexts": ["ui/DpsMeter.gdc"]}
+{"source": "(You)", "contexts": ["ui/DpsMeter.gdc"]}
+{"source": "[center][b][color=#44ccff]DAMAGE METER[/color][/b][/center]", "contexts": ["ui/DpsMeter.gdc"]}
+{"source": "[center][color=#aaaaaa]%sAverage:[/color] [color=#ffff88]%s DPS[/color]     [color=#aaaaaa]Peak:[/color] [color=#ffaa00]%s DPS[/color][/center]", "contexts": ["ui/DpsMeter.gdc"]}
+{"source": "Damage Meter:", "contexts": ["ui/DpsMeter.gdc"]}
+{"source": "No damage recorded", "contexts": ["ui/DpsMeter.gdc"]}
+{"source": "PEAK", "contexts": ["ui/DpsMeter.gdc"]}
+{"source": "receiving ...", "contexts": ["ui/DpsMeter.gdc"]}
+{"source": "Receiving damage data ...", "contexts": ["ui/DpsMeter.gdc"]}
+{"source": "Team", "contexts": ["ui/DpsMeter.gdc"]}
+{"source": "... [Static] ...", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "[ %s ] Ready", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "[ PERFORMANCE ]", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "[Automated Loop]", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "[b]Automated SOS:[/b]", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "[b]Civilian Radio:[/b]", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "[b]Deep Space Distress Signal:[/b]", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "[b]Global Defense Network:[/b]", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "[b]Intercepted Transmission:[/b]", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "[b]Military High Command:[/b]", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "[b]Orbital Command:[/b]", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "[b]Planet-Wide Broadcast:[/b]", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "[b]Planetary Emergency Alert:[/b]", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "[b]Unknown Broadcaster:[/b]", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "[Signal Lost]", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "[Transmission Terminated]", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Abandon your posts! Flee to {sector}! May God help us...", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "ActionBarRoot", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "ActiveBuffsVBox", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "AlertsVBox", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "All defense fleets, form a perimeter around {sector}!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "All ships, retreat! The jammer is lost!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "All {cities} remaining shelters have gone dark.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Armor:", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "atmospheric scrubbers", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Blackout Protocol", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Blockade fleet, form up around the station. We cannot let them escape!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Broadcasting for galaxy-wide help. Anyone out there?", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "By decree of the High Council, all citizens must take up arms!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Casualties have exceeded {casualties}. They're all gone...", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "CenterWarningLabel", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "civilian datanet", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Civilian death toll is rising rapidly, currently over {casualties}. Keep firing!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Code Red", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Compass", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Condition Zero", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Continental Shelf", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Core collapse imminent. It was an honor serving with you.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "core stabilizer", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Debris Active: %d", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "DebugPanel", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Destroy the Planet Killer, we must survive at all costs.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Directive 7", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Do not yield! The {system} must be protected at all costs!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Does anyone copy? ...Please. We're burning.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Don't let them take the {system}! Wait... no, they've breached it!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Down that ship or we're going to lose the planet!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Draw Calls: %d", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "EncounterDmgLabel", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Enemies Active: %d", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Equatorial Zone", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Estimated casualties: {casualties}. Send immediate help to {sector}!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Evacuation failed. {sector} is completely silent.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "evacuation relay", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Evacuation transports destroyed in {sector}. We are trapped.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Evacuation transports destroyed. We are trapped on the station.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Extinction Level Event", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Final Stand", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "FPS: %d", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "geothermal taps", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "global logistics network", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Grid Alpha", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Hive Block 7", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Hold your ground in {sector}! Our families are depending on us.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "HullBar", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "HullBarP2", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "HullLabel", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "HullLabelP2", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Icon", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Integrity:", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Integrity: 0% (Destroyed)", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Intercepting fleet taking heavy damage. Defend the jammer!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Is anyone left out there? Please... respond...", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Label", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "LayoutHBox", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Major urban centers in {sector} are on fire, we may not make it.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Martial Law", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "military high command", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "No transports left. Tell my family...", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "orbital defense net", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Orbital Ring", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Orphan Nodes: %d", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "P1Tag", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "P2Tag", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Planet Full Alert System activated. {status} confirmed.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Planet {system} failing across multiple sectors.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Planetary crust pierced. Core integrity threatened.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Planetary lockdown initiated. All civilians to shelters. {status} is in effect.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "planetary mantle", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Planetary mantle critically damaged near {sector}.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "planetary shield generator", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "PlanetHealthLabel", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "PlanetIntegrityHUD: Missing UI nodes. Expected Root/IntegrityLabel and Root/IntegrityBar.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Polar Outpost Beta", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "power grid", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Projectiles: %d", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Protocol Omega", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "RAM: %.1f MB", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Root", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Root/IntegrityBar", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Root/IntegrityLabel", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Row", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Sector Zero", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "ShieldBar", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "ShieldBarP2", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "ShieldLabel", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "ShieldLabelP2", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Shields failing in {sector}! The {system} cannot take another hit.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Shields:", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "ShipRoot", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "ShipSprite", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Station command signing off... It's over.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Station core destabilized! The jammer is going to blow!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Station hull integrity is failing. Divert all power to the {system}!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Station {system} failing across multiple sectors.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Sub-Sector 4", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "SYSTEM: [ %s ] depleted.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Target their weapon systems! Protect the jamming array at all costs!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Target their weapon systems! We can still win this!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "TargetModeLabel", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "tectonic dampeners", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "The atmosphere is igniting. There is no escape.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "the Capital District", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "the Eastern Seaboard", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "The fleet is taking massive casualties! Do not let them breach the jammer!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "the Global Meridian", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "The jammer is collapsing! Evacuate immediately!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "the Northern Hemisphere", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "the Primary Ecumenopolis", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "the Southern Colonies", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "the Upper Stratosphere", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "The {system} has fallen. God save us...", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "They are trying to break the {system}! Hold the line!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "They broke the blockade... [Static]", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "This is {sector} command... signing off. It's over.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "To any surviving ships: flee the system. The planet is lost.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Total Lockdown", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Total Nodes: %d", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Unidentified Planet Killer ship detected in {sector}, concentrate fire!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Warning: primary tethers on the warp array are snapping!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Warning: structural failure detected in the {system}.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Warp array critical! Abandon the station! Flee to {sector}!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Warp interdiction field fluctuating! Keep them away from the central spire!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "Warp Jammer station under heavy fire in {sector}! Concentrate fire on that ship!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "water purification hubs", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "We are looking at {casualties} dead... The oceans are boiling.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "We are losing ships by the minute. Reinforcements requested at the jammer station!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "We are taking heavy losses in {sector}. Send reinforcements!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "We fought to the last... [Heavy breathing]... forgive us.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "We've lost the blockade fleet... the station is defenseless.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "We've lost the {system}... there's nothing more we can do.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "{cities} cities completely engulfed. Estimated casualties: {casualties}.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "{cities} cities erased from the map... just like that.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "{cities} cities reporting massive tectonic upheavals!", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "{cities} major cities wiped out in minutes. It's over.", "contexts": ["ui/PlanetIntegrityHUD.gdc"]}
+{"source": "[center][b]Black Market Orbital[/b][/center]\nBuy and Sell Weapons and Modules, repair and upgrade.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[center][color=#aaaaaa][b]CLASSIFIED THREAT[/b][/color][/center]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[center][color=#aaddff][b]TACTICAL READOUT[/b][/color][/center]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[center][color=#aaddff][b]⛊ STRONGHOLD ⛊[/b][/color][/center]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[center][color=#ff22ff][b]☠ BOSS WARP JAMMER ☠[/b][/color][/center]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[center][color=#ff5522][b]⛊ BATTLESHIP BLOCKADE ⛊[/b][/color][/center]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[center][color=#ffaa22][b]⚠ ELITE WARP JAMMER ⚠[/b][/color][/center]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[center][color=#ffaa22][b]⚠ HEAVY WARP JAMMER ⚠[/b][/color][/center]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[center][color=#ffaa22][b]⚠ SWARM WARP JAMMER ⚠[/b][/color][/center]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[center][color=#ffaa22][b]⚠ WARP JAMMER DETECTED ⚠[/b][/color][/center]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[center][color=#ffd700][b]✧ TREASURE PLANET ✧[/b][/color][/center]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[center][color=%s][b][pulse color=#ff6666 height=0.0 freq=2.0]☠ RAID TARGET ☠[/pulse][/b][/color][/center]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[center][color=%s][b]⬡ ARTIFICIAL PLANET ⬡[/b][/color][/center]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#00ffff][b]Planetary Shield Matrix[/b][/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#888888]No orbital defenses detected.[/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#888888]Orbital defenses neutralized.[/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#888888]Sensors jammed. Orbital defenses masked.[/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#88ccff][i]Only debris remains of this world.[/i][/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#88ccff][i]Target locked. Awaiting planet killer deployment sequence.[/i][/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#88ccff][i]Warning: Planetary shielding is actively blocking our scans. Threat level and defenses are completely unknown. Proceed with extreme caution.[/i][/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#aaaaaa][font_size=12]Enemy Fire Rate: %.2fx[/font_size][/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#aaaaaa]Choose the next planet to attack by selecting it with the mouse.\n\nHover over a target to see relevant stats about its state and orbital defenses.\n\nRight-Click a node to set a path for planning routes.[/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#aaddff][b]Galactic Shop[/b][/color]\n[color=#cccccc]You can spend your credits to repair your hull or upgrade your ship, and sell and purchase new weapons and modules at a Galactic Shop.[/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#aaddff][b]Stronghold Planet[/b][/color]\n[color=#cccccc]Compact but highly militarized. Usually smaller in radius but features a staggering amount of orbital batteries and is shielded.[/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#aaddff]Mass:[/color] %s px", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#cccccc]• Layout: %d Segments\n• Integrity: %s per seg\n• Array Movement: %s\n• Recharge: %s[/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#ff2222][b]Last Demo Planet Detected, Defenses increased by 400%, good luck.[/b][/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#ff2222][b]WARNING: %s DETECTED[/b][/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#ff2222]Defense Lethality: [b]%.1fx[/b][/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#ff22ff][b]Boss Planet[/b][/color]\n[color=#cccccc]Extremely large, heavily fortified worlds, frequently guarded by active Planetary Defense Ships.[/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#ff22ff][b]Boss Warp Jammer[/b][/color]\n[color=#cccccc]A gigantic deep space warp station defended by a massive, heavily armored capital flagship wielding multiple weapon systems. Recommended to avoid.[/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#ff22ff][b]Elite Boss Planet[/b][/color]\n[color=#cccccc]Among the most difficult targets in the sector. Expect overbearing size and lethal concentrations of firepower.[/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#ff4444][b]Elite Planet[/b][/color]\n[color=#cccccc]Usually features a dense network of orbital defenses and larger planetary mass.[/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#ff4444]Deals +%d%% more damage to wingmen.[/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#ff5522][b]Battleship Blockade[/b][/color]\n[color=#cccccc]A massive orbital station heavily fortified by a large squadron of interceptor Battleships. Extreme danger.[/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#ff6666][b]Orbital Batteries[/b][/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#ff9933]Planet Armor: [b]x%s[/b] crust toughness[/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#ffaa22][b]Elite Warp Jammer[/b][/color]\n[color=#cccccc]Defended by a single, hyper-agile interceptor PK Destroyer Battleship. Evasion is critical.[/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#ffaa22][b]Heavy Warp Jammer[/b][/color]\n[color=#cccccc]Defended by heavily armored, slow-moving dreadnoughts.[/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#ffaa22][b]Swarm Warp Jammer[/b][/color]\n[color=#cccccc]Defended by a massive swarm of fast, fragile interceptor ships.[/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#ffaa22][b]Warp Jammer Station[/b][/color]\n[color=#cccccc]Defended by a specialized fleet of deep space combat interceptors.[/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#ffcc44]Planet Damage Reduction: [b]%.1f%%[/b][/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#ffd700][b]Treasure Planet[/b][/color]\n[color=#cccccc]An incredibly rare, resource-rich world with a vault of weapons and modules. Destroying it yields massive credit payouts and grants highly valuable recovered hardware however Treasure planets are heavily defended.[/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=#ffd700]Est. Yield:[/color] %d - %d Credits", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=%s][b]Artificial Planet[/b][/color]\n[color=#cccccc]A constructed world held together by its own superstructure. It is only defeated once it is [b]fully destroyed[/b]: nearly all of its terrain must be removed (it falls at [b]%d%%[/b] Integrity instead of the usual %d%%), and chunks broken loose don't end the fight early. To make up for it, Artificial planets are smaller than Strongholds. Late in the fight their overheated crust becomes unstable and starts setting off chain-reaction explosions. Pays a little more than a normal planet.[/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=%s][b]MUST BE FULLY DESTROYED:[/b] only falls at [b]%d%%[/b] Integrity[/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=%s][b]RAID FORTIFICATION:[/b] defenses deal [b]x%s[/b] damage, crust is [b]x%s[/b] tougher[/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=%s][b]Raid Planet[/b][/color]\n[color=#cccccc]The most dangerous and best-defended worlds in deep space. Built like a Boss planet, but every orbital battery deals [b]%sx damage[/b] and the crust is [b]%sx tougher[/b] than the depth would suggest, with fully hardened planet armor. Meant for players who want to put a finished build to the test. Pays out more credits than any other planet and counts as its own kill on your service record.[/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "[color=%s][b]Storm Type: %s[/b][/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Abandon hope of a quick kill. Layered crust armor and lethal %s emplacements detected.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Abandoned world. Scanners show zero orbital activity.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Abyss", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Abyssal Space", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Active Rotation", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Advanced targeting systems locked on. High %s activity.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "AdvancedTooltip", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Aether Space", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Alpha", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Altair", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Ambush imminent from %d ships. Target the central relay to clear the sector.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Annihilation matrix active. God-killer class network supported by %s.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Artificial lattice detected beneath the crust. Partial damage will not bring it down.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Astral", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Atmospheric interference severe.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Barren planet. No defensive signatures detected.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Bastion", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "BEAM", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Beta", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Blankets the sector in widespread clouds of flak for heavy area denial.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Bulwark", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "CanvasLayer", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Centauri", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Citadel", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Constructed world. Its superstructure will hold until almost nothing is left of it.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Crimson", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Dark Space", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Deep Space", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Deep space citadel world. Every %s battery is running at triple output behind a hardened mantle.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Deep space interception by %d enemy vessels. Survive and eliminate the jamming station.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Defended by a dense grid of continuous laser weaponry.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Delta", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Dense heavy metal readings detected in the atmosphere.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Deploys a dense grid of slow, large area-denial projectiles.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Deploys an endless swarm of weak, slow missiles to overwhelm defenses.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Deploys dreadnought-class payloads: slow, massive, and highly damaging.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Deploys massive clouds of smaller, highly erratic micro-missiles.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "DifficultyStars", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Distant", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Echo", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Electronic jamming signals overwhelming sensors.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Electronic long range attack on sensors detected.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Elite vanguard detected. Brace for incoming %s barrage.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Elysium", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "End Space", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Enemy Fleet Level:", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Enemy Ship signature detected.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Enemy squadron signature detected. Count: %d", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Energy Beams: [b]%d[/b]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Engineered mass with a reactive core. Expect volatile chain reactions once it starts to fail.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Eridani", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Expanse", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Extreme danger. Planetary shield matrix supported by heavy %s.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Extremely high radiation reading from a single point on the planet.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Fallen", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Fast Rotation", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Features a fatal, needle-thin beam with extreme charge-up times but poor tracking.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Features vastly increased missile silo deployments.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Fires a single, highly destructive, slow-moving payload. Evasion is critical.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Fires extremely large, high-damage point defense projectiles.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Fires massive waves of unpredictable, scatter-tracking missiles.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Fires massive, devastating projectiles with a very slow operational cadence.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Fires massive, unavoidable, slow-sweeping lethal beams.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Fires perfectly tracking, rapidly firing, deadly thin neutron beams.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Fires specialized gravity rounds that are unpredictable.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Fires specialized hyper-velocity rounds at increased fire rates.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Flak Cannons: [b]%d[/b]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Fortified Planet detected. %s sensors detected.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Fortress", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Fortress-class signature. Command advises only fully proven fleets engage the %s grid here.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Frontier Space", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "GalaxyBG", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Gamma", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Gauntlet", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Generates gigantic, lethal energy beams with significant windup times.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Gravity Mortars: [b]%d[/b]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Guarded by a local defense fleet of %d ships.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Guarded by a local defense ship.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Heavily fortified stronghold. Dense %s network online.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Heavy Cannons: [b]%d[/b]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "High", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "High exotic energy signatures detected.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Hold", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Hostile sensor contact detected.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Hostile squadron of %d detected. Destroy their warp jammer to escape.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "III", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Inner", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Kamino", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "LASER", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "LAST", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "last gift", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Lethal threat level. Sensors highlight deadly %s batteries.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Light resistance expected. Commencing targeting of %s.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Local Space", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Lost", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Low", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Major", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Massive energy spike detected. Fleet-killer %s active.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Minor", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Missile Silos: [b]%d[/b]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Multiple planetary defense ships detected: %d", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Navigational hazards compound the threat.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Neo", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Nexus", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Normal planetary defense grid. Detecting hostile targeting from %s.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Not a planet. A machine the size of one. Strip it down to the frame.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Offline", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Omega", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Online", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Orbital Mines: [b]%d[/b]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Outer", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Outer Space", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Outpost", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Overwhelming %s signatures. This is a fortress of death.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Planet has a larger amount of beam weapons that recharge and fire rapidly.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Planet heavily prioritizes high-impact cannon batteries.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Planet is blanketed in an overwhelming array of rapid-fire point defense systems.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Planet Level:", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Planetary Defense Ship Detected.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Planetary Shield: [b]Active[/b]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Point Defense: [b]%d[/b]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Point Defenses", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Precursor Space", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Prime", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Radar contact: %d Hostile Interceptors.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Radar contact: Hostile Interceptor.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Raid Level:", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "RAID TARGET. Reinforced planetary crust and overcharged %s. Nothing in this sector compares.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Rapidly deploys overwhelming orbital minefields that reach deep into space.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Reach", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Redoubt", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Rigel", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Scattered defenses. Some %s activity detected.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "SectorTitleLabel", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Secundus", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Sensors picking up minor %s emplacements.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Sensors struggling through local anomalies.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Shattered", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Shield Recharge: [color=#44ffaa][b]Online[/b][/color]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "ShipPreview", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "ShipPreviewLayer", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "ShipPreviewP2", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "ShipPreviewRoot", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Silence on all frequencies. No defenses present.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Silent", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Singularity Space", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Sirius", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Standard orbital grid. Localized %s present.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Star Textures", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Static", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "System", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Taris", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Tartarus", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Tertius", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Tractor Beams: [b]%d[/b]", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "TypeIndicator", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Unknown atmospheric anomalies detected.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Unknown planetary sensor dampeners found.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Unknown Signatures", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Unprotected rock. A simple target for the planet killer.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Utilizes high-lock tractor beams to immobilize targets for executing strikes.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Vandor", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Vega", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Verdant", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Very Rapid Rotation", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Void", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Void Space", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Warfront", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Warning. Terrifying concentration of %s detected. Survival unlikely.", "contexts": ["ui/StarMapController.gdc"]}
+{"source": "Zero", "contexts": ["ui/StarMapController.gdc"]}
