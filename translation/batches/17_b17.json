@@ -1,0 +1,274 @@
+[
+[
+57,
+"  Урон/с [color=#%s]%s %s[font_size=11]%s[/font_size][/color]   Залп [color=#%s]%s %s[font_size=11]%s[/font_size][/color]"
+],
+[
+869,
+"УСТАНОВЛЕННЫЕ ЯДРА"
+],
+[
+1652,
+"ДРУГИЕ УСТАНОВЛЕННЫЕ ЯДРА"
+],
+[
+2100,
+"Ячейка %d"
+],
+[
+2460,
+"ПРОТИВ УСТАНОВЛЕННОГО ОРУЖИЯ"
+],
+[
+2461,
+"ПРОТИВ ДРУГОГО УСТАНОВЛЕННОГО ОРУЖИЯ"
+],
+[
+2765,
+"[color=#%s][b]Превышает урон %d из %d[/b][/color] [color=gray](урон/с) · [/color][color=#%s]%d из %d[/color] [color=gray](залп)[/color]"
+],
+[
+2978,
+"[color=gray][font_size=11]+%d ещё не показано[/font_size][/color]"
+],
+[
+2991,
+"[font_size=11][color=#%s]▲ зелёный[/color][color=gray] = наведённое оружие сильнее   [/color][color=#%s]▼ красный[/color][color=gray] = слабее[/color][/font_size]"
+],
+[
+2992,
+"[font_size=11][color=gray]Наведено: урон/с %s · залп %s[/color][/font_size]"
+],
+[
+2993,
+"[font_size=11][color=gray]С чем будет соседствовать наведённое ядро.[/color][/font_size]"
+],
+[
+547,
+"Длительность боя: %s\n"
+],
+[
+557,
+"Лучший критический удар: %s\n"
+],
+[
+559,
+"Лучший удар: %s\n"
+],
+[
+561,
+"Лучший удар эскорта: %s\n"
+],
+[
+768,
+"Поглощённый урон: %s\n"
+],
+[
+1729,
+"Урон корпусу навсегда: %s\n"
+],
+[
+1944,
+"Завершение забега отправит счёт и статистику в твой ранг. "
+],
+[
+2102,
+"Слот %d: [color=#555555]Пусто[/color]\n"
+],
+[
+2104,
+"Слот %d: [color=white]%s[/color]\n"
+],
+[
+2106,
+"Слот %d: [color=white]%s[/color]%s\n"
+],
+[
+2215,
+"Эффект бури: %s\n"
+],
+[
+2273,
+"Цель: %s (%s)\n"
+],
+[
+2670,
+"[b]Корабль эскорта %d[/b]\n"
+],
+[
+2772,
+"[color=#555555]В этом забеге эскорт не развёрнут.[/color]"
+],
+[
+2775,
+"[color=#55ff55][i]Получено %s дополнительных кредитов за уничтожение защитного корабля планеты[/i][/color]\n"
+],
+[
+2791,
+"[color=#aaaaaa]Средний урон/с:[/color] [color=#ffff88]%s[/color]\n"
+],
+[
+2793,
+"[color=#aaaaaa]Длительность боя:[/color] [color=#ffffff]%s[/color]\n"
+],
+[
+2796,
+"[color=#aaaaaa]Лучший критический удар:[/color] [color=#ffaa00]%s[/color]\n"
+],
+[
+2798,
+"[color=#aaaaaa]Лучший удар:[/color] [color=#ffff77]%s[/color]\n"
+],
+[
+2800,
+"[color=#aaaaaa]Лучший удар эскорта:[/color] [color=#77ff77]%s[/color]\n"
+],
+[
+2804,
+"[color=#aaaaaa]Извлечено ядер за забег:[/color] %d\n"
+],
+[
+2807,
+"[color=#aaaaaa]Кредиты с вражеских кораблей:[/color] [color=#55ff55]%s[/color] [color=#666666](всего на команду, выше — часть каждого)[/color]\n"
+],
+[
+2809,
+"[color=#aaaaaa]Остаток кредитов:[/color] [color=#55ff77]%s[/color]\n"
+],
+[
+2812,
+"[color=#aaaaaa]Нанесено урона:[/color] [color=#ffff88]%s[/color]\n"
+],
+[
+2814,
+"[color=#aaaaaa]Поглощено урона:[/color] [color=#ff7777]%s[/color]\n"
+],
+[
+2816,
+"[color=#aaaaaa]Защитные корабли:[/color] [color=white]%d[/color]\n"
+],
+[
+2818,
+"[color=#aaaaaa]Достигнутая глубина:[/color] %d\n"
+],
+[
+2820,
+"[color=#aaaaaa]Глубина:[/color] [color=white]%d[/color]\n"
+],
+[
+2822,
+"[color=#aaaaaa]Элитные / боссы / элитные боссы / рейдовые:[/color] %d / %d / %d / [color=#ff4444]%d[/color]\n"
+],
+[
+2824,
+"[color=#aaaaaa]Уничтожено вражеских кораблей:[/color] [color=#ffffff]%s[/color]\n"
+],
+[
+2827,
+"[color=#aaaaaa]Итоговый счёт:[/color] [color=#ffd700]%s[/color]\n"
+],
+[
+2829,
+"[color=#aaaaaa]Остаток корпуса:[/color] [color=#88ff99]%s (%.0f%%)[/color]\n"
+],
+[
+2831,
+"[color=#aaaaaa]Наибольший полученный удар:[/color] [color=#ff8888]%s[/color]\n"
+],
+[
+2834,
+"[color=#aaaaaa]Максимальный корпус:[/color] %s\n"
+],
+[
+2836,
+"[color=#aaaaaa]Максимальный щит:[/color] %s\n"
+],
+[
+2838,
+"[color=#aaaaaa]Урон корпусу навсегда:[/color] [color=#55ff55]Нет — сухой док ARC восстановил корпус полностью[/color]\n"
+],
+[
+2840,
+"[color=#aaaaaa]Урон корпусу навсегда:[/color] [color=#ff4444]%s[/color]\n"
+],
+[
+2842,
+"[color=#aaaaaa]Извлечено планетарных ядер:[/color] [color=#ffaa00]%d[/color] [color=#666666](всего: %s)[/color]\n"
+],
+[
+2844,
+"[color=#aaaaaa]Уничтожено планетарной массы:[/color] %s\n"
+],
+[
+2846,
+"[color=#aaaaaa]Уничтожено планет:[/color] %d\n"
+],
+[
+2849,
+"[color=#aaaaaa]Повреждения корпуса игрока 2:[/color] [color=#55ff55]Нет — сухой док ARC восстановил корпус полностью[/color]\n"
+],
+[
+2851,
+"[color=#aaaaaa]Повреждения корпуса игрока 2:[/color] [color=#ff4444]%s[/color]\n"
+],
+[
+2853,
+"[color=#aaaaaa]Повреждения корпуса игрока 2:[/color] [color=#ff4444]Флагман уничтожен[/color]\n"
+],
+[
+2855,
+"[color=#aaaaaa]Завершить сейчас:[/color] [color=#ffffff]%d[/color] ядер забега [color=#aaaaaa]→[/color] [color=#ffaa00][b]%d[/b][/color] ядер "
+],
+[
+2857,
+"[color=#aaaaaa]Бонусные ядра за завершение:[/color] [color=#55ff55]+%d[/color]\n"
+],
+[
+2859,
+"[color=#aaaaaa]Планетарные ядра забега:[/color] [color=#ffaa00]%d[/color]\n"
+],
+[
+2862,
+"[color=#aaaaaa]Зерно забега:[/color] %d\n"
+],
+[
+2865,
+"[color=#aaaaaa]Забегов завершено:[/color] %d  [color=#aaaaaa]Следующий множитель:[/color] [color=#ffaa00]%s[/color]\n"
+],
+[
+2868,
+"[color=#aaaaaa]Наземная оборона:[/color] [color=white]%d[/color]\n"
+],
+[
+2870,
+"[color=#aaaaaa]Цель:[/color] [color=#ffffff]%s[/color] (%s)%s\n"
+],
+[
+2872,
+"[color=#aaaaaa]Всего нанесено урона:[/color] %s\n"
+],
+[
+2874,
+"[color=#aaaaaa]Всего планетарных ядер:[/color] [color=#ffaa00]%s[/color]\n"
+],
+[
+2876,
+"[color=#aaaaaa]Выжило эскорта:[/color] [color=#88ff99]%d / %d[/color]\n"
+],
+[
+2951,
+"[color=#ffd700]Трофеи найдены:[/color] %s [color=#ffffff]добавлено в трюм[/color]\n"
+],
+[
+2954,
+"[color=#ffd700]Сокровища извлечены:[/color] [color=#ffffff]редких модулей в трюм: %d[/color]\n"
+],
+[
+3557,
+"каждый раз, когда ты завершаешь забег, этот множитель растёт на 25%. "
+],
+[
+5152,
+"ты можешь нажать [color=#ffaa00]«Завершить забег»[/color], чтобы закончить его сейчас и получить "
+]
+]
