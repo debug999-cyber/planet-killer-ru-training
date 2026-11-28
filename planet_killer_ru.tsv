@@ -1,0 +1,876 @@
+Options	Настройки
+Settings	Настройки
+SETTINGS	НАСТРОЙКИ
+Resolution:	Разрешение:
+Resolution	Разрешение
+Fullscreen	Полноэкранный режим
+Enable V-Sync	Вертикальная синхронизация
+V-Sync	Вертикальная синхронизация
+Enable Colorblind Cursor	Контрастный курсор
+Show Damage Numbers	Показывать числа урона
+Screen Shake Enabled	Тряска экрана
+Screen Shake	Тряска экрана
+Planet Transmission Audio	Озвучка радиоперехватов
+Master Volume	Общая громкость
+Music Volume	Громкость музыки
+Sound Effects Volume	Громкость эффектов
+Mute Music	Выключить музыку
+Controller Sensitivity	Чувствительность геймпада
+Custom Cursor Enabled	Особый курсор
+Custom Cursor	Особый курсор
+Enable Dynamic Projectile Lighting	Динамический свет от снарядов
+Dynamic Lighting	Динамическое освещение
+Reset to Defaults	Сбросить настройки
+Apply Settings	Применить настройки
+Close Options	Закрыть настройки
+Cursor Color	Цвет курсора
+Cursor Size	Размер курсора
+Drag to cycle the cursor through every color.	Перетащи ползунок, чтобы выбрать цвет курсора.
+Master	Общая
+Music	Музыка
+SFX	Эффекты
+Master Vol	Общая громкость
+Music Vol	Громкость музыки
+SFX Vol	Громкость эффектов
+Resume Run	Продолжить вылет
+Start Run	Начать вылет
+New Run	Новый вылет
+Resume Co-op Run	Продолжить совместный вылет
+New Co-op Run	Новый совместный вылет
+Start Co-op Run	Начать совместный вылет
+Controls	Управление
+Debug Mode	Режим отладки
+Exit Game	Выйти из игры
+Destroy all the planets.	Уничтожь все планеты.
+Loading main menu and the entire universe.	Загрузка главного меню и всей вселенной.
+Created by Talisman One Studio	Создано студией Talisman One
+How to Play	Как играть
+Continue	Продолжить
+Submit Feedback	Оставить отзыв
+Report Bugs	Сообщить об ошибке
+Lifetime Stats	Общая статистика
+Global Leaderboards	Мировой рейтинг
+LIFETIME SERVICE RECORD	ПОСЛУЖНОЙ СПИСОК
+GLOBAL NETWORK: TOP OPERATIVES	МИРОВОЙ РЕЙТИНГ ПИЛОТОВ
+SELECT LEADERBOARD	ВЫБЕРИ ТАБЛИЦУ
+RANK	РАНГ
+OPERATIVE	ПИЛОТ
+SHIP USED	КОРАБЛЬ
+PLANETS DESTROYED	ПЛАНЕТ УНИЧТОЖЕНО
+TOTAL SCORE	ОБЩИЙ СЧЁТ
+All ships	Все корабли
+No entries yet.	Записей пока нет.
+Steam Network Offline or not running.	Нет подключения к Steam.
+Total Combat Time	Общее время в бою
+Last Run Score	Счёт последнего вылета
+Best Planet Killer Run Score	Лучший счёт за вылет
+Total Credits Looted	Кредитов добыто
+Furthest Sector Depth Reached	Максимальная глубина сектора
+Black Markets Visited	Посещено чёрных рынков
+Runs Retired	Прервано вылетов
+Total Planets Destroyed	Всего уничтожено планет
+Strongholds Destroyed	Уничтожено планет-крепостей
+Elite Planets Destroyed	Уничтожено элитных планет
+Boss Planets Destroyed	Уничтожено планет-боссов
+Elite Boss Planets Destroyed	Уничтожено элитных планет-боссов
+Raid Planets Destroyed	Уничтожено рейдовых планет
+Warp Jammers Cleared	Уничтожено глушителей варпа
+Missiles Destroyed by PD Systems	Ракет перехвачено системами ПРО
+Most Planets Killed in a Single Run	Рекорд уничтоженных планет за вылет
+Fastest Planet Kill	Самое быстрое уничтожение планеты
+Fastest Boss Planet Kill	Самое быстрое уничтожение планеты-босса
+Total Damage Dealt All-Time	Всего нанесено урона
+Highest Damage Dealt to Single Planet	Рекорд урона одной планете
+Total Damage Taken All-Time	Всего получено урона
+Most Damage Taken in One Hit	Рекорд полученного урона за попадание
+Highest Max Hull Integrity Achieved	Рекорд прочности корпуса
+Highest Max Shield Achieved	Рекорд ёмкости щита
+Reset Data	Сбросить данные
+Confirm System Wipe	Подтверди удаление данных
+Are you sure you want to permanently delete your service record? This cannot be undone.	Удалить послужной список навсегда? Данные восстановить нельзя.
+WIPE DATA	УДАЛИТЬ ДАННЫЕ
+CANCEL	ОТМЕНА
+Cancel	Отмена
+Delete Save	Удалить сохранение
+Load Anyway	Всё равно загрузить
+INCOMPATIBLE SAVE	НЕСОВМЕСТИМОЕ СОХРАНЕНИЕ
+ACTIVE CO-OP RUN	СОВМЕСТНЫЙ ВЫЛЕТ В ПРОЦЕССЕ
+ACTIVE RUN DETECTED	ВЫЛЕТ В ПРОЦЕССЕ
+FLIGHT CONTROLS	УПРАВЛЕНИЕ ПОЛЁТОМ
+Click a binding, then press the key or mouse button you want. ESC cancels a rebind.	Выбери назначение и нажми клавишу или кнопку мыши. Esc отменяет изменение.
+ACTION	ДЕЙСТВИЕ
+WHAT IT DOES	ОПИСАНИЕ
+BINDING	НАЗНАЧЕНИЕ
+Save Bindings	Сохранить управление
+Save Bindings*	Сохранить управление*
+Unbind	Снять назначение
+Press a key...	Нажми клавишу…
+Unbound	Не назначено
+Rebind cancelled.	Изменение отменено.
+Defaults restored. Save to keep them.	Настройки сброшены. Сохрани, чтобы применить.
+Bindings saved.	Управление сохранено.
+Return	Назад
+Apply	Применить
+Close	Закрыть
+OK	ОК
+Ok	ОК
+PAUSED	ПАУЗА
+Resume	Продолжить
+Return to Main Menu	Вернуться в главное меню
+Save & Quit to Main Menu	Сохранить и выйти в главное меню
+Exit to Desktop	Выйти на рабочий стол
+Return to Menu	Вернуться в меню
+Select your Planet Killer	Выбери свой корабль
+Choose your starting ship. Use Scroll-Wheel to zoom in or out.	Выбери корабль. Прокрутка колёсика меняет масштаб.
+Deploy	Вылет
+Circuits	Контуры
+Ship Circuits	Контуры корабля
+Unlock via Wishlist	Открыть через список желаемого
+Ship Encyclopedia	Энциклопедия кораблей
+Confirm Unlock	Подтвердить открытие
+Locked	Закрыто
+Ship Class Designations	Обозначения классов кораблей
+Glossary	Словарь
+Close Encyclopedia	Закрыть энциклопедию
+Glossary of Terms	Словарь терминов
+Search terms (e.g. heat, crit, wingman, armor)...	Поиск терминов, например heat, crit, wingman или armor…
+No terms match your search.	Ничего не найдено.
+Ship Classes	Классы кораблей
+Frigates	Фрегаты
+Cruisers	Крейсеры
+Multi-Role Frames	Многоцелевые корабли
+Industrial & Support	Промышленные и вспомогательные
+Stealth Bombers	Малозаметные бомбардировщики
+Dreadnoughts	Дредноуты
+Dreadnought Vanguards	Дредноуты авангарда
+Siege Platforms	Осадные платформы
+Ship Directory	Справочник кораблей
+Fleet Wingmen	Корабли сопровождения
+Ship Lifetime Record	Статистика корабля
+ACTIVE BONUSES	ДЕЙСТВУЮЩИЕ БОНУСЫ
+Enter Re-Roll Mode	Перебросить свойства
+Cancel Re-Roll Mode	Отменить переброс
+Confirm Re-Roll	Подтвердить переброс
+No Circuits active — select one above to equip it.	Активных контуров нет. Выбери контур выше, чтобы установить его.
+Weapon and Module Inventory	Инвентарь оружия и модулей
+Loadout Slots	Ячейки оснащения
+Drag Modules onto slots	Перетащи модули в ячейки
+Fleet Bay	Ангар эскорта
+Drag weapons onto wingmen	Перетащи оружие на корабли эскорта
+Next Planet	Следующая планета
+Normal	Обычная
+Far	Дальняя
+SHOP ▶	МАГАЗИН ▶
+◀ SHOP	◀ МАГАЗИН
+Economy	Экономика
+Galactic Credits	Галактические кредиты
+Standard currency used to acquire new hardware at Black Market Orbitals.	За эти кредиты покупают оснащение на орбитальном чёрном рынке.
+Flagship	Флагман
+Fleet Support	Поддержка флота
+Active Wingmen	Корабли эскорта
+Wingman Hull	Корпус эскорта
+Fleet Est. DPS	Урон эскорта в секунду
+Fleet Burst Dmg	Урон залпа эскорта
+Weapon	Оружие
+Utility Core	Вспомогательное ядро
+Projectile	Снаряд
+Beam Emitter	Лучевой излучатель
+Salvo Beam Cannon	Залповая лучевая пушка
+Guided Missile	Управляемая ракета
+Turret (Mouse Aim)	Турель (наведение мышью)
+Fixed (Forward)	Неподвижное (стреляет вперёд)
+Common	Обычное
+Uncommon	Необычное
+Rare	Редкое
+Epic	Эпическое
+Legendary	Легендарное
+Alien Artifact	Инопланетный артефакт
+Extinction	Вымирание
+Supernova	Сверхновая
+Unarmed Ship	Корабль без оружия
+No weapons equipped into ship...	На корабле нет установленного оружия…
+Launch anyways	Всё равно вылететь
+Defense	Защита
+Hull Integrity	Прочность корпуса
+Shield Capacity	Ёмкость щита
+A regenerating energy barrier that absorbs incoming damage before your hull.	Самовосстанавливающийся энергетический барьер, принимающий урон до корпуса.
+Shield Regen	Восстановление щита
+Point Defense	Противоракетная оборона
+PD Scan Range	Дальность ПРО
+PD Cooldown	Перезарядка ПРО
+Total Dmg Reduction.	Общее снижение урона
+Hull Dmg Reduction.	Снижение урона корпусу
+Shield Dmg Reduction.	Снижение урона щиту
+Offense	Вооружение
+Est. DPS	Урон в секунду
+Estimated DPS	Урон в секунду
+Burst Dmg	Урон залпа
+Crit Chance	Шанс критического попадания
+Crit Damage	Критический урон
+Dmg Modifier	Множитель урона
+Weapon Cooldown	Перезарядка оружия
+Mobility	Манёвренность
+Top Speed	Максимальная скорость
+Thrust	Тяга
+Strafe Speed	Боковая скорость
+Turn Rate	Скорость поворота
+Damage	Урон
+Cooldown	Перезарядка
+None	Нет
+Credits: 0	Кредиты: 0
+Repair Hull	Починить корпус
+Drop items here to sell	Перетащи предметы сюда для продажи
+Drop items here to upgrade	Перетащи предметы сюда для улучшения
+Done Shopping	Выйти из магазина
+WARNING: this item is currently equipped.	Внимание: предмет сейчас установлен.
+Sell Item	Продать предмет
+Upgrade	Улучшить
+Upgrade Item	Улучшить предмет
+Forged Item	Закалённый предмет
+Confirm Purchase	Подтвердить покупку
+SOLD	ПРОДАНО
+Galactic Shop	Галактический магазин
+Planet Cores	Планетарные ядра
+Sector Depth	Глубина сектора
+Planets Destroyed	Уничтожено планет
+Unknown Signal	Неизвестный сигнал
+UNREACHABLE	НЕДОСТУПНО
+Target: Planet [TAB]	Цель: планета [Tab]
+Target: Enemy Ships [TAB]	Цель: вражеские корабли [Tab]
+Integrity: --%	Прочность: —%
+Armor: --/--	Броня: —/—
+Shields: --/--	Щиты: —/—
+⚠ Shields Down	⚠ Щиты отключены
+⚠ Player 2 Shields Down	⚠ Щиты игрока 2 отключены
+PLAYER 1	ИГРОК 1
+PLAYER 2	ИГРОК 2
+Station	Станция
+Planet	Планета
+Start Game	Начать игру
+Debug Toggle	Режим отладки
+Mk1 Blaster	Бластер Mk1
+Standard issue twin-emitter. Reliable, but you'll want to upgrade soon.	Штатный двойной излучатель. Надёжен, но скоро захочется его заменить.
+Vulcan 3m Rotary Cannon	Роторная пушка «Вулкан», 3 м
+Unleashes a devastating, super-rapid torrent of 30 high-velocity kinetic slugs. Requires a long cooldown after the burst.	Выпускает шквал из 30 высокоскоростных кинетических снарядов. После залпа долго перезаряжается.
+Nuclear Fusion Bomb	Термоядерная бомба
+Slow, heavy nuclear fusion bomb fired by a cannon. Deals massive damage and deposits radioactive material.	Медленная тяжёлая термоядерная бомба. Наносит огромный урон и оставляет радиоактивное вещество.
+Double-Plated Armor Core	Ядро двойной брони
+Increases armor.	Повышает броню.
+Gyro Stabilizer Core	Ядро гиростабилизатора
+Increases total weapon damage.	Повышает общий урон оружия.
+Quad 6m Medium Cannon	Четверная средняя пушка, 6 м
+Medium 6 meter explosive cannon, moderate cooldown, good crater/heat damage.	Средняя фугасная пушка с умеренной перезарядкой. Оставляет глубокие кратеры и сильно нагревает породу.
+Shredder 1m Flak Cannon	Зенитная пушка «Измельчитель», 1 м
+Close-range weapon. High spread, multiple 1 meter pellets.	Оружие ближнего боя. Выпускает несколько метровых дробин с большим разбросом.
+Hyper-Velocity Railgun	Гиперскоростной рельсотрон
+Precision terrain digging projectile. Extreme speed, high bore, kinetic explosion.	Точный снаряд с огромной скоростью. Глубоко пробивает породу и вызывает кинетический взрыв.
+Plasma Emitter	Плазменный излучатель
+High fire-rate chaotic plasma projectiles with a wide random damage range.	Скорострельный поток нестабильных плазменных снарядов с большим разбросом урона.
+Hellfire Swarm	Рой «Адское пламя»
+Salvo-fire guided heat collapsing missiles with thrust vectoring.	Выпускает залп управляемых терморакет с изменяемым вектором тяги.
+Double Thermal Bore	Двойной термобур
+2 Continuous thermal beams that melt terrain.	Два непрерывных тепловых луча плавят породу.
+Ion Pulse	Ионный импульс
+Short-burst high-energy beam discharge after a short charge up.	После короткой зарядки выпускает мощный импульсный луч.
+Doomsday 35m Torpedo	Торпеда «Судный день», 35 м
+Single heavy 35 meter torpedo. Very slow and long cooldown, but with immense explosive power.	Одна тяжёлая 35-метровая торпеда. Летит медленно и долго перезаряжается, зато взрыв исключительно мощный.
+Magma Lance 4m	Магматическое копьё, 4 м
+Fires a concentrated ball of super-heated plasma.	Выпускает плотный шар сверхгорячей плазмы.
+Anti-matter Plasma Bomb	Плазменная бомба с антиматерией
+Fires an unstable anomaly with a massive wake that collapses into 3 devastating projectiles.	Запускает нестабильную аномалию с широким следом, которая распадается на три разрушительных снаряда.
+1m Nano-Swarm Launcher	Пусковая установка нанороя, 1 м
+Unleashes a cloud of 16 1 meter explosive missiles.	Выпускает облако из 16 метровых фугасных ракет.
+Overclock Unit	Блок разгона
+Reduces weapon cooldown.	Сокращает перезарядку оружия.
+Quartz Skipper	«Кварцевый прыгун»
+Fires high-restitution projectiles that bounce off terrain and come back down dealing heigher damage each time.	Снаряды отскакивают от поверхности. С каждым новым попаданием урон растёт.
+Airburst Flak	Зенитный снаряд воздушного подрыва
+Proximity-fused shell that showers the area with shrapnel.	Неконтактный взрыватель подрывает снаряд, осыпая область осколками.
+Mag-Mine Launcher	Пусковая установка магнитных мин
+Highly explosive projectiles adhere to surfaces and detonate after a short delay.	Мощные фугасные снаряды прилипают к поверхности и взрываются с небольшой задержкой.
+Star-Dart Javelin	Кинетический дротик «Звезда»
+Cold-launch kinetic dart that accelerates to hypersonic speeds and bores deep on impact. Needs distance to spool up.	Кинетический дротик холодного пуска разгоняется до гиперзвука и глубоко пробивает цель. Для разгона нужно расстояние.
+Twin 4.5m HE Cannon	Спаренная фугасная пушка, 4,5 м
+Twin 4.5 meter cannons with high explosive power, little penetration.	Две 4,5-метровые пушки с мощным взрывом и малой пробивной способностью.
+The Core Eater	Пожиратель ядер
+Launches a slow, biological burrower that seeks planet cores. Ignores Shields.	Выпускает медленный биологический снаряд, который прогрызает путь к ядру планеты. Игнорирует щиты.
+Infinity Sphere	Сфера бесконечности
+A strange bouncing destructive energy ball.	Странный разрушительный энергетический шар, отскакивающий от поверхности.
+Prism Laser Cannon	Призматическая лазерная пушка
+Refracts light into 8 simultaneous cutting beams.	Преломляет свет и выпускает восемь режущих лучей одновременно.
+Heavy Flak Line	Тяжёлая зенитная батарея
+Fires a dense horizontal wall of kinetic explosive slugs.	Выпускает плотную горизонтальную стену фугасных кинетических снарядов.
+Phase Torpedo	Фазовая торпеда
+Spectral projectile that ignores terrain collisions, planetary shields, and detonates after a delay.	Снаряд проходит сквозь породу и планетарные щиты, а затем взрывается.
+Heavy 3.7M Autocannon	Тяжёлая автопушка, 3,7 м
+Slower fire rate, higher kinetic impact. Good for carving deep.	Редкие выстрелы с сильным кинетическим ударом. Пробивают глубокие каналы.
+Tri-Cutter UV Array	Тройной УФ-резак
+Fires three beams in a fixed spread pattern.	Выпускает три луча под фиксированными углами.
+Magnetic 9m Coilgun	Магнитная пушка, 9 м
+Pinpoint accuracy and high velocity. Punches through terrain efficiently.	Высокая точность и скорость. Снаряд эффективно пробивает породу.
+High-Capacity Emitters	Излучатели повышенной ёмкости
+Increases maximum shields	Повышает максимальную ёмкость щитов
+Siege Retrofit	Осадное усиление
+Increases weapon damage and armor.	Повышает урон оружия и броню.
+Hydra Rocket Pod	Ракетный блок «Гидра»
+Forward-fired rocket pod. Dense spread volleys, good for wide area damage.	Носовой ракетный блок. Плотные залпы накрывают большую площадь.
+2m Seeker Pack	Блок самонаведения, 2 м
+Guided micro-salvo of six 2 meter explosive missiles.	Микрозалп из шести двухметровых управляемых фугасных ракет.
+Meteor Cluster Shell	Кассетный снаряд «Метеор»
+Detonates above terrain and rains shrapnel. Great for crater carpets.	Взрывается над поверхностью и осыпает её осколками, оставляя множество кратеров.
+Kinetic Barrage	Кинетический залп
+Tight cone barrage of kinetic penetrator rounds.	Выпускает бронебойные кинетические снаряды узким конусом.
+4m Siege Mortar	Осадная мортира, 4 м
+Slow, heavy 4 meter explosive shells.	Медленные тяжёлые четырёхметровые фугасные снаряды.
+Thermite Carpet	Термитный ковёр
+Blankets the area in searing incendiary charges with high terrain heat.	Покрывает область зажигательными зарядами, которые сильно нагревают породу.
+Star-Sunder Beam	Луч «Звездолом»
+A massive, quick duration cutting beam for eradicating planetary crust. Said to emit similar power levels to a small star. Extremely long cooldown.	Мощный короткий луч срезает планетарную кору. Говорят, его мощность сравнима с небольшой звездой. Перезаряжается очень долго.
+Slag Shotgun	Шлаковый дробовик
+Sprays erratic, high-heat slag that melts crust instantly.	Разбрасывает раскалённый шлак, мгновенно плавящий кору.
+Seismic Depth Charge	Сейсмическая глубинная бомба
+Bores deep underground before detonating into shrapnel.	Глубоко уходит в породу, затем взрывается с разлётом осколков.
+Void Piercer	Пронзатель пустоты
+High-velocity needle that ignores small obstacles and bores deep into the core.	Скоростная игла прошивает мелкие преграды и уходит глубоко в ядро.
+Solar Flare 1m Repeater	Скорострел «Солнечная вспышка», 1 м
+Forward Mounted Rapid-fire plasma bolts with zero residue. Carves through crust cleanly.	Носовая скорострельная установка. Плазменные заряды срезают кору, не оставляя осадка.
+Gravity Well Torpedo	Торпеда «Гравитационный колодец»
+Slow moving shell that creates massive, clean craters on impact.	Медленный снаряд оставляет огромный чистый кратер.
+Storm-Bringer MLRS	РСЗО «Буревестник»
+Launches a tight cluster of 12 high speed guided deep terrain-piercing rockets.	Выпускает плотный залп из 12 быстрых управляемых ракет, глубоко пробивающих породу.
+Neutron Beam	Нейтронный луч
+A thin, high-frequency beam that deletes terrain instantly in a thin line.	Тонкий высокочастотный луч мгновенно прорезает породу.
+Tailwind Interceptor	Перехватчик «Попутный ветер»
+A high-speed, highly agile missile launched from the rear of the ship. Arcs aggressively to strike the surface from different angles.	Быстрая манёвренная ракета стартует с кормы и заходит на цель по дуге с разных углов.
+Chemical Siege Laser	Химический осадный лазер
+Fast recharge low-energy beam for sustained precision terrain removal.	Слабый, быстро заряжающийся луч для непрерывного точного срезания породы.
+4m Stinger Missile Pod	Ракетный блок «Жало», 4 м
+Rapid 4-shot guided missile salvo. Medium explosive damage, high accuracy.	Быстрый залп из четырёх точных управляемых ракет со средним уроном.
+4M Heavy Guided Torpedo	Тяжёлая управляемая торпеда, 4 м
+Large guided payload. Slow flight speed but massive impact.	Крупный управляемый заряд. Летит медленно, но сильно бьёт.
+Goliath 50m Cannon	Пушка «Голиаф», 50 м
+Heavy 50 meter single-shot explosive cannon. High impact, long reload.	Тяжёлая одноствольная фугасная пушка. Мощный удар и долгая перезарядка.
+6M Meteor Barrage Cannon	Залповая пушка «Метеор», 6 м
+Slow salvo-based cannon barrage. Fires five high-explosive 6 meter shells, one per second, then performs a long reload. Excellent for walking craters across a planet surface.	Выпускает пять шестиметровых фугасных снарядов по одному в секунду, затем долго перезаряжается. Удобно прокладывать цепочку кратеров.
+Emerald Sickle Array	Батарея «Изумрудный серп»
+Fires a rapid 6-shot volley of plasma spikes out the sides that aggressively curve inward and expire quickly.	Выпускает по бортам быстрый залп из шести плазменных шипов, которые резко сходятся к цели и быстро исчезают.
+1m Salvo Excimer Beam Cannon	Залповая эксимерная пушка, 1 м
+Fires a sequential salvo of 4 short-lasting high-intensity beams in a random 30-degree arc.	Последовательно выпускает четыре коротких мощных луча в случайном секторе шириной 30°.
+Parallel Fiber Melting-Array	Параллельная термическая батарея
+Five hull-fixed parallel cutting beams fired straight ahead, efficient terrain damage. Point the nose at the target.	Пять неподвижных режущих лучей стреляют параллельно прямо по курсу. Направь нос корабля на цель.
+High Explosive 2M Gravity Charge	Фугасный гравитационный заряд, 2 м
+Heavy charge launched at high speed, then retro-thrusters brake it to a crawl allowing planet gravity to guide it to an impact point.	Тяжёлый заряд стартует быстро, затем тормозные двигатели почти останавливают его и гравитация планеты направляет его к точке удара.
+Phase-Gen Core	Ядро фазогенератора
+Regenerates shields over time.	Постепенно восстанавливает щиты.
+Adamantite Plating	Адамантитовая обшивка
+Reduces damage taken by armor.	Снижает получаемый бронёй урон.
+Forcefield Hardener	Усилитель силового поля
+Reduces damage taken by shields.	Снижает получаемый щитами урон.
+Iron Curtain System	Система «Железный занавес»
+Reduces damage taken from all sources.	Снижает весь входящий урон.
+Vector Thrusters	Двигатели с вектором тяги
+Increases speed and turn-rate.	Повышает скорость полёта и поворота.
+Targeting Matrix	Матрица наведения
+Increases Critical Hit Chance	Повышает шанс критического попадания
+Fleet Targeting Booster	Усилитель наведения флота
+Increases Wingman Fleet damage	Повышает урон эскорта
+Fleet Overdrive Uplink	Канал боевого форсажа флота
+Increases the fire rate of all active wingmen.	Повышает скорострельность всех активных кораблей эскорта.
+Commander's Matrix	Матрица командира
+Boosts Wingman Fleet damage, Fleet fire rate, Fleet hull.	Повышает урон, скорострельность и прочность корпуса эскорта.
+Prismatic Aegis Core	Ядро призматической эгиды
+Regenerates shields by a percentage of max capacity and supercharges beam emitters.	Восстанавливает долю максимального запаса щитов и усиливает лучевые излучатели.
+Aegis Overdrive (Active)	Форсаж эгиды (активное)
+Temporarily supercharges shield emitters.\nPress its slot key (1-9) or the Activate Items key to activate.	Временно усиливает излучатели щита.\nНажми клавишу слота (1–9) или клавишу активации предметов.
+Ablative Plating (Active)	Абляционная обшивка (активное)
+Temporarily deploys heavy ablative hull armor.\nPress its slot key (1-9) or the Activate Items key to activate.	Временно развёртывает тяжёлую абляционную защиту корпуса.\nНажми клавишу слота (1–9) или клавишу активации предметов.
+Sentinel PD Array	Батарея ПРО «Страж»
+Installs an automated anti-missile laser point defense turret.	Устанавливает автоматическую противоракетную лазерную турель.
+Level: %d %s	Уровень: %d · %s
+LVL %d %s	Ур. %d · %s
+Lv. %d	Ур. %d
+Level %d	Уровень %d
+Ship Level: %d	Уровень корабля: %d
+Re-roll Rewards (%d left)	Обновить награды (осталось %d)
+Re-rolled planetary core rewards.	Награды за ядро планеты обновлены.
+Hold SHIFT to inspect your loadout	Удерживай Shift, чтобы осмотреть снаряжение
+Choose your starting technology	Выбери стартовую технологию
+Choose your planetary core reward	Выбери награду за ядро планеты
+Skip Rewards & Salvage (+10% Random Stat)	Разобрать награды (+10% к случайному параметру)
+CURRENTLY EQUIPPED (SLOT 1)	УСТАНОВЛЕНО В СЛОТЕ 1
+Anomalous duplicate weapon resonance detected...	Обнаружен аномальный резонанс одинаковых орудий…
+SUPERNOVA-CLASS SIGNATURE DETECTED.	ОБНАРУЖЕНА СИГНАТУРА КЛАССА «СВЕРХНОВАЯ».
+Extinction-level ordnance signature detected.	Обнаружено оружие класса «Вымирание».
+Unidentified Alien Artifact detected.	Обнаружен неизвестный инопланетный артефакт.
+High-value Legendary hardware isolated.	Найдено ценное легендарное оборудование.
+Epic-grade technology available.	Доступна эпическая технология.
+Two Rare items detected, one Common.	Найдено два редких и одно обычное устройство.
+Two Rare items detected, one Uncommon.	Найдено два редких и одно необычное устройство.
+One Rare item isolated alongside two Uncommon.	Найдено одно редкое и два необычных устройства.
+Rare quality equipment detected.	Обнаружено редкое оборудование.
+Three Uncommon modules available.	Доступны три необычных модуля.
+Uncommon upgrades isolated.	Найдены необычные улучшения.
+Standard issue Planet Killer technology choices.	Доступно штатное оборудование «Истребителя планет».
+Salvaged tech applied to thrusters. (+10% Max Speed)	Технологии переданы двигателям (+10% к максимальной скорости).
+Salvaged tech applied to emitters. (+10% Max Shields)	Технологии переданы излучателям (+10% к максимальным щитам).
+Salvaged tech applied to plating. (+10% Max Hull)	Технологии добавлены к обшивке (+10% к максимальной прочности).
+Hardware Specs	Характеристики оборудования
+ACTIVE ABILITY	АКТИВНАЯ СПОСОБНОСТЬ
+Active Effect	Эффект при активации
+Stats (Base)	Базовые характеристики
+Ship Powercore Upgraded.	Энергетическое ядро улучшено.
+Forged: +%d%% damage. Cannot be upgraded further.	Закалено: +%d%% к урону. Дальнейшее улучшение невозможно.
+Forged: +%d%% module effect. Cannot be upgraded further.	Закалено: +%d%% к эффекту модуля. Дальнейшее улучшение невозможно.
+(Forged %d/%d)	(Закалка %d/%d)
+(Upgraded +%d)	(Улучшение +%d)
+Range: %s	Дальность: %s
+Effective Range: %s	Эффективная дальность: %s
+Mount: %s	Установка: %s
+Class: %s	Класс: %s
+Payload: %s	Мощность заряда: %s
+Charge-up: %s	Зарядка: %s
+Simultaneous Beams: %s	Одновременные лучи: %s
+Beam Duration: %s	Длительность луча: %s
+Salvo: %s	Серия: %s
+Volley: %s	Залп: %s
+Damage: %s	Урон: %s
+Cooldown: %.1fs	Перезарядка: %.1f с
+Cooldown: %s	Перезарядка: %s
+Duration: %.1fs	Длительность: %.1f с
+Duration: %s	Длительность: %s
+Fire Cycle: %s	Цикл стрельбы: %s
+Impact Speed: %s	Скорость при ударе: %s
+Shots: %s	Выстрелы: %s
+Burst Dmg: %s	Урон залпа: %s
+Est. DPS: %s	Примерный урон/с: %s
+per hit	за попадание
+Sequential Salvo	Последовательный залп
+Spread	Разброс
+(Avg)	(среднее)
+Secured new hardware: %s	Получено оборудование: %s
+Acquired tactical advantage: %s	Получено тактическое преимущество: %s
+Flagship fully repaired.	Флагман полностью отремонтирован.
+Warp in distance: %s	Дистанция выхода из варпа: %s
+Normal: warp in close to the target.\nFar: warp in ~2.5x further out (still inside the combat zone).\nNot applied on Warp Jammer station encounters.	Обычная: выход из варпа рядом с целью.\nДальняя: примерно в 2,5 раза дальше, но в пределах зоны боя.\nНа станциях с глушителем варпа настройка не действует.
+INNATE BONUSES	ВРОЖДЁННЫЕ БОНУСЫ
+INHERENT TRAITS	ОСОБЕННОСТИ
+HARDPOINT BONUSES	БОНУСЫ ОРУДИЙНЫХ СЛОТОВ
+BASE HULL	БАЗОВЫЙ КОРПУС
+CLASS TRAIT (%s)	БОНУС КЛАССА (%s)
+Slot %d:	Слот %d:
+No ship selected.	Корабль не выбран.
+ESCORT VESSEL	КОРАБЛЬ ЭСКОРТА
+Autonomous combat craft.	Автономный боевой корабль.
+Equipped weapons operate at %d%% Damage and %d%% Fire Rate.	Установленное оружие работает с уроном %d%% и скорострельностью %d%%.
+Hull Integrity:	Прочность корпуса:
+Armed with:	Вооружение:
+Unarmed (Standard weapons active)	Без оружия (работает штатное вооружение)
+No target data available.	Нет данных о цели.
+Black Market Orbital	Станция чёрного рынка
+Secure zone. Click and Drag into inventory to buy weapons/modules.	Безопасная зона. Перетащи оружие или модуль в инвентарь, чтобы купить.
+☆ BOSS ☆	☆ БОСС ☆
+☢ ELITE BOSS ☢	☢ ЭЛИТНЫЙ БОСС ☢
+⚠ ELITE THREAT ⚠	⚠ ЭЛИТНАЯ УГРОЗА ⚠
+⚠ WARP JAMMER ⚠	⚠ ГЛУШИТЕЛЬ ВАРПА ⚠
+Standard Target	Обычная цель
+WARNING: %s	ВНИМАНИЕ: %s
+⚠ Hostile Interceptors Detected: %d	⚠ Вражеские перехватчики: %d
+Orbital Batteries Active: %d	Активные орбитальные батареи: %d
+Minimal orbital defenses detected.	Орбитальная оборона минимальна.
+TARGET: %s	ЦЕЛЬ: %s
+Overwhelming Force.\nProbable Victory.	Решающие преимущество.\nПобеда вероятна.
+Favorable Odds.\nExpected standard resistance.	Благоприятные шансы.\nОжидается обычное сопротивление.
+Warning.\nTactical maneuvering advised.	Внимание.\nРекомендуется маневрировать.
+DANGER.\nHull destruction probability high.	ОПАСНОСТЬ.\nВелика вероятность гибели корабля.
+CRITICAL WARNING.	КРИТИЧЕСКАЯ УГРОЗА.
+Est. Success Chance: %.1f%%	Примерный шанс успеха: %.1f%%
+Click and drag weapons and modules into your ship's slots.	Перетащи оружие и модули в свободные слоты корабля.
+Now you're ready to destroy your first planet.\nGood luck.	Теперь можно уничтожить первую планету.\nУдачи.
+Player 1 Loadout Slots - %s	Снаряжение игрока 1 · %s
+Player 2 Loadout Slots - %s	Снаряжение игрока 2 · %s
+Use WASD + Mouse to Destroy the Planet	Уничтожь планету с помощью WASD и мыши
+Use Mouse Scroll Wheel to Zoom In or Out	Колесо мыши приближает и отдаляет камеру
+PLAYER 2: Left stick to fly, right stick to aim, trigger to fire, X for actives	Игрок 2: левый стик — полёт, правый — прицел, курок — огонь, X — активация
+☠ RAID TARGET — DEFENSES AT %d%% POWER, CRUST REINFORCED x%d	☠ РЕЙД · МОЩНОСТЬ ОБОРОНЫ %d%%, КОРА УСИЛЕНА ×%d
+Destroy the Warp Jammer Station to escape	Уничтожь станцию с глушителем варпа, чтобы уйти
+◯ Radar Lock Detected - Unidentified Enemy Ship	◯ Захват радаром · неизвестный вражеский корабль
+◯ Radar Lock Detected - %d Unidentified Enemy Ships	◯ Захват радаром · неизвестных вражеских кораблей: %d
+HOSTILE WARP SIGNATURE DETECTED	ОБНАРУЖЕН ВРАЖЕСКИЙ ВАРП-СИГНАЛ
+HOSTILE WARP SIGNATURES DETECTED	ОБНАРУЖЕНЫ ВРАЖЕСКИЕ ВАРП-СИГНАЛЫ
+WARNING: OUT OF COMBAT ZONE	ВНИМАНИЕ: ВНЕ ЗОНЫ БОЯ
+Return to Battlefield: %d m	До зоны боя: %d м
+Too far from Target Planet, Hostile Interdiction Warp Signatures Detected.	Целевая планета слишком далеко. Обнаружены варп-сигналы вражеских перехватчиков.
+⚠ FLAGSHIP DESTROYED — COMMAND TRANSFERRED	⚠ ФЛАГМАН УНИЧТОЖЕН · УПРАВЛЕНИЕ ПЕРЕДАНО
+Flagship destroyed. Emergency command transferred to a surviving wingman.	Флагман уничтожен. Управление передано уцелевшему кораблю эскорта.
+◆ SALVAGE RECOVERED — %s	◆ НАЙДЕНЫ ТРОФЕИ · %s
+Storm Modifier:	Эффект бури:
+AFTER-BATTLE REPORT	ОТЧЁТ О БОЕ
+TACTICAL SUMMARY	ТАКТИЧЕСКАЯ СВОДКА
+Target:	Цель:
+Battle Duration:	Длительность боя:
+Damage Tanked:	Поглощённый урон:
+Permanent Hull Damage:	Повреждения корпуса:
+Player 2 Hull Damage:	Повреждения корпуса игрока 2:
+Flagship destroyed	Флагман уничтожен
+Biggest Hit Dealt:	Сильнейшее попадание:
+Biggest Crit Dealt:	Сильнейший критический удар:
+Biggest Wingman Hit:	Сильнейшее попадание эскорта:
+Credits Earned:	Получено кредитов:
+Planet Cores Extracted:	Извлечено планетарных ядер:
+Enemy Ships Destroyed:	Уничтожено вражеских кораблей:
+Credits From Enemy Ships:	Кредиты за вражеские корабли:
+Treasure Extracted:	Найдены сокровища:
+Depth:	Глубина:
+Surface Defenses:	Наземная оборона:
+Defense Ships:	Корабли обороны:
+Damage Dealt:	Нанесено урона:
+Average DPS:	Средний урон/с:
+Largest Hit Taken:	Сильнейшее полученное попадание:
+Hull Remaining:	Осталось прочности корпуса:
+Wingmen Surviving:	Уцелели в эскорте:
+Run Planets Destroyed:	Уничтожено планет за забег:
+Run Planet Cores:	Планетарных ядер за забег:
+Current Credits:	Текущие кредиты:
+Battle report copied to clipboard!	Отчёт о бое скопирован!
+Mission Successful: Warping Away.	Миссия выполнена. Уходим в варп.
+SIGNATURE DETECTED — DEFENSES ENGAGING	СИГНАТУРА ОБНАРУЖЕНА · ОБОРОНА ОТКРЫВАЕТ ОГОНЬ
+SILENT RUNNING — UNDETECTED FOR %d SECONDS	СКРЫТНЫЙ РЕЖИМ · ДО ОБНАРУЖЕНИЯ %d СЕК.
+Flagship Downed, entire fleet destroyed	Флагман подбит, весь флот уничтожен
+Both Flagships Downed, entire fleet destroyed	Оба флагмана подбиты, весь флот уничтожен
+Flagship and fleet destroyed by %s.	Флагман и флот уничтожены. Противник: %s.
+--- RUN HISTORY LOG ---	— ЖУРНАЛ ЗАБЕГА —
+Run log copied to clipboard!	Журнал забега скопирован!
+FINAL STATS	ИТОГИ ЗАБЕГА
+Depth Reached:	Достигнутая глубина:
+Planets Destroyed:	Уничтожено планет:
+Final Score:	Итоговый счёт:
+Total Damage Dealt:	Общий нанесённый урон:
+Planetary Mass Destroyed:	Уничтоженная планетарная масса:
+Credits Remaining:	Осталось кредитов:
+Elite / Boss / Elite Boss / Raid:	Элита / босс / элитный босс / рейд:
+Run Seed:	Ключ забега:
+Cores Extracted This Run:	Извлечено ядер за забег:
+Retirement Bonus Cores:	Бонусные ядра за завершение:
+Runs Retired:	Забегов завершено досрочно:
+Next Multiplier:	Следующий множитель:
+Total Planet Cores:	Всего планетарных ядер:
+Max Hull:	Максимальная прочность корпуса:
+Max Shield:	Максимальный запас щита:
+FLIGHT PATH	МАРШРУТ
+FLAGSHIP LOADOUT	СНАРЯЖЕНИЕ ФЛАГМАНА
+PLAYER 1 LOADOUT	СНАРЯЖЕНИЕ ИГРОКА 1
+PLAYER 2 LOADOUT	СНАРЯЖЕНИЕ ИГРОКА 2
+TACTICAL PERKS	ТАКТИЧЕСКИЕ УЛУЧШЕНИЯ
+No perks acquired	Улучшения не получены
+No loadout found	Снаряжение не найдено
+FLEET COMMAND	УПРАВЛЕНИЕ ФЛОТОМ
+No wingmen deployed this run.	В этом забеге эскорт не использовался.
+New Enemy Ship Detected.	Обнаружен новый вражеский корабль.
+Pursuing Enemy Ship Detected.	Обнаружен вражеский преследователь.
+Transfer Link Recharging (%.1fs)	Перезарядка передачи управления (%.1f с)
+Player 1 Flagship Downed	Флагман игрока 1 подбит
+Player 2 Flagship Downed	Флагман игрока 2 подбит
+Field manual for new commanders. Every term below is something you will meet on ship cards, item tooltips, the star map or the battle HUD. Pick a category on the left, or search for a word.	Справочник для новых командиров. Здесь собраны термины с карточек кораблей, подсказок к предметам, звёздной карты и боевого интерфейса. Выбери категорию слева или воспользуйся поиском.
+Planet & Terrain	Планеты и поверхность
+Weapons & Firing	Оружие и стрельба
+Defense & Survival	Оборона и выживание
+Fleet & Wingmen	Флот и эскорт
+Items & Upgrades	Предметы и улучшения
+Economy & Progression	Экономика и прогресс
+Planet Defenses	Планетарная оборона
+How the planet breaks, melts and dies.	Как планета разрушается, плавится и погибает.
+Reading a weapon card and what each firing style does.	Как читать карточки оружия и чем отличаются способы стрельбы.
+Keeping your flagship in one piece.	Как сохранить флагман в бою.
+Escort ships and the stats that drive them.	Корабли эскорта и их характеристики.
+Rarity, levels, cores, perks and how bonuses stack.	Редкость, уровни, ядра, улучшения и сложение бонусов.
+Credits, Planet Cores, score and long-term unlocks.	Кредиты, планетарные ядра, очки и постоянные разблокировки.
+What the planet shoots back with.	Чем планета отвечает на огонь.
+Node types and the numbers shown before you jump.	Типы узлов и показатели перед прыжком.
+Heat	Нагрев
+Heat Power	Мощность нагрева
+Multiplies how much heat your weapons deposit. More heat means rock stays molten longer and flows further, so impacts reshape the planet more and hit ships and shields harder.	Умножает нагрев от оружия. Чем больше тепла, тем дольше порода остаётся жидкой и тем дальше растекается. Попадания сильнее меняют планету и сильнее бьют по кораблям и щитам.
+Crater	Кратер
+The hole an impact punches into the surface. Its size grows with the weapon's damage, the shot's impact speed and critical hits. Bigger craters remove more rock, and removed rock is planet HP.	Яма от удара. Её размер растёт с уроном, скоростью попадания и критическими попаданиями. Больший кратер удаляет больше породы и отнимает больше здоровья планеты.
+Bore / Tunnel	Пробитие / туннель
+Fast shots don't just crater the surface. They drill a tapered tunnel past the crater, and the faster the impact, the deeper the tunnel (up to a limit). Weapons that "bore deep" are good at reaching cores and hollowing out the planet from inside.	Скоростные снаряды пробивают за кратером сужающийся туннель. Чем выше скорость удара, тем глубже туннель, до определённого предела. Оружие с высоким пробитием помогает добраться до ядер и разрушить планету изнутри.
+Bore Strength	Глубина пробития
+Multiplies the length of the tunnels your shots drill. It does not widen the crater, it just digs deeper.	Удлиняет туннели от попаданий. Ширина кратера остаётся прежней.
+Integrity	Целостность
+The planet's health bar. It falls faster than the rock you remove: with half the planet's mass left, Integrity is already near 13%%. The planet is destroyed when Integrity drops to [b]%s[/b] (roughly 40%% of its mass carved away), or instantly if 85%% or more of the remaining rock has been cut loose from the core and is floating free. Artificial planets only fall at [b]%s[/b] Integrity.	Шкала здоровья планеты. Когда остаётся половина массы, целостность уже около 13%%. Планета гибнет при [b]%s[/b] целостности (утрачено примерно 40%% массы) или сразу, если 85%% оставшейся породы отделено от ядра. Искусственные планеты гибнут только при [b]%s[/b] целостности.
+Chain Reactions	Цепные реакции
+Once a planet is 90% damaged, white-hot rock can spontaneously explode and heat the rock around it, setting off more blasts. Normal planets break apart before this point, so you'll only see it on Artificial planets.	При 90% повреждений раскалённая порода может самопроизвольно взрываться и запускать новые взрывы вокруг. Обычные планеты распадаются раньше, поэтому это бывает лишь на искусственных.
+Planet HP	Здоровье планеты
+Every pixel of planet is worth 5 HP, so a planet's max HP comes from its size. Current HP follows Integrity, which is why it drops faster than the visible damage. Weapon damage numbers are planet HP removed.	Каждый пиксель планеты даёт 5 ОЗ. Максимум зависит от размера, а текущее здоровье следует за целостностью и падает быстрее, чем меняется видимая поверхность. Цифры урона показывают потерянные ОЗ.
+Planet Armor / Planet Damage Reduction	Броня планеты / снижение урона
+Planet Core (orb)	Планетарное ядро (сфера)
+The glowing orbs buried inside most planets. A core breaks after 3 to 5 hits of [i]any[/i] strength (hits less than a split second apart count once), blowing a large crater and awarding Planet Cores: 1 normally, more at depth 15, 20 and 30. Cores marked "+1 CR" also pay a credit.	Светящиеся сферы внутри большинства планет. Ядро ломается после 3–5 попаданий [i]любой[/i] силы. Попадания с очень малым интервалом считаются одним. Взрыв оставляет большой кратер и приносит 1 ядро, а на глубине 15, 20 и 30 — больше. Пометка «+1 CR» даёт ещё и кредит.
+Ramming	Таран
+Flying into the surface fast (above about 110 speed) carves a small crater, damages your ship by a share of the impact and bounces you back. Bumping in slowly is harmless.	Удар о поверхность на скорости выше примерно 110 оставляет кратер, повреждает корабль и отбрасывает его. Медленное касание безвредно.
+Deposit / Slag	Осадок / шлак
+Some weapons spray molten or radioactive material that partly refills their own crater or tunnel. It looks dramatic and stays hot, but it slightly reduces how much rock the shot removes.	Некоторое оружие распыляет расплав или радиоактивное вещество. Оно остаётся горячим и частично заполняет свой кратер или туннель, поэтому удаляется чуть меньше породы.
+Wake	След снаряда
+A heated trail some projectiles leave behind as they tear through rock. It mostly softens and lights up the terrain along the path.	Горячий след некоторых снарядов. Он размягчает и подсвечивает породу вдоль траектории.
+Mass (star map)	Масса (звёздная карта)
+The planet's size in pixels. Bigger planets have more HP and take longer to break.	Размер планеты в пикселях. У крупных планет выше запас ОЗ, и разрушать их дольше.
+Burst Damage	Урон залпа
+Damage from one trigger pull, counting every shot it fires. On the loadout stat sheet, Burst is all of your weapons firing at once.	Урон одного нажатия на спуск с учётом всех выстрелов. На экране снаряжения это суммарный залп всего оружия.
+Estimated damage per second: burst damage divided by the weapon's full fire cycle. The best single number for comparing weapons.	Средний урон в секунду. Урон залпа делится на полный цикл стрельбы. Удобно для сравнения оружия.
+Cooldown / Cooldown Speed	Перезарядка / скорость перезарядки
+Fire Cycle (beams)	Цикл стрельбы (лучи)
+A beam's true time between shots: its cooldown, plus how long the beam stays on, plus any charge-up.	Фактический промежуток между выстрелами луча. Сумма перезарядки, времени работы луча и зарядки.
+Projectile Speed / Impact Speed	Скорость снаряда / скорость при ударе
+Weapon Class	Класс оружия
+Mount: Turret / Fixed	Установка: турель / неподвижное
+A [b]Turret[/b] weapon fires at your cursor. A [b]Fixed (Forward)[/b] weapon fires straight out of the nose, so you aim it by turning the ship.	[b]Турель[/b] стреляет в сторону курсора. [b]Неподвижное орудие[/b] стреляет прямо по курсу, поэтому наводится поворотом корабля.
+Volley: Spread / Sequential Salvo	Залп: разброс / последовательная серия
+Weapons that fire several shots per trigger pull do it one of two ways. A [b]Spread[/b] fires them all at once in a cone. A [b]Sequential Salvo[/b] fires them one after another in quick succession.	Оружие с несколькими выстрелами за одно нажатие выпускает их [b]одновременно конусом[/b] или [b]быстрой последовательной серией[/b].
+Projectiles per Fire	Снарядов за выстрел
+Charge-up	Зарядка
+A wind-up before the weapon fires. Common on heavy beams and lances.	Пауза перед выстрелом. Часто встречается у тяжёлых лучевых орудий.
+Pulsed vs Continuous Beam	Импульсный и непрерывный лучи
+A [b]pulsed[/b] beam fires bursts that blow out craters. A [b]continuous[/b] (cutting) beam drags a molten line across the surface for as long as it stays on; wider beams carve more.	[b]Импульсный[/b] луч выбивает кратеры короткими вспышками. [b]Непрерывный[/b] режущий луч плавит линию на поверхности всё время работы. Чем шире луч, тем больше он срезает.
+Guided / Homing	Управляемое оружие / самонаведение
+Guided missiles fly straight briefly, then steer toward the planet, each aiming at a slightly different spot so a swarm spreads out. Press [b]Toggle Target[/b] (TAB by default) to make them chase enemy ships instead.	Управляемые ракеты недолго летят прямо, затем расходятся к разным точкам планеты. Нажми [b]«Переключить цель»[/b] (Tab по умолчанию), чтобы они преследовали вражеские корабли.
+Proximity Fuse / Airburst / Flak	Неконтактный взрыватель / воздушный подрыв
+The shell bursts just above the surface instead of hitting it. Only the fragments it throws out carve rock.	Снаряд разрывается над поверхностью. Породу выбивают только его осколки.
+Shrapnel / Fragments / Cluster	Шрапнель / осколки / кассетный заряд
+Smaller child shots spawned when the main shot hits or expires. Each fragment makes its own smaller crater.	Мелкие снаряды, на которые распадается основной заряд при попадании или по таймеру. Каждый оставляет свой небольшой кратер.
+Ricochet	Рикошет
+The shot bounces off the surface instead of stopping. Each bounce carves a smaller crater, and each surviving bounce hits 25% harder than the last.	Снаряд отскакивает от поверхности. Каждый рикошет оставляет меньший кратер, но последующее попадание наносит на 25% больше урона.
+Sticky	Липкий снаряд
+The shot sticks to whatever it lands on and explodes after a short fuse.	Снаряд прилипает к цели и взрывается с небольшой задержкой.
+Penetrator / Phase	Проникающее / фазовое оружие
+Passes through rock without stopping and explodes deep inside the planet when its timer runs out, often into shrapnel. Good for reaching buried cores. Some, like the Phase Torpedo and The Core Eater, also pass straight through planetary shields.	Снаряд проходит через породу и взрывается глубоко внутри планеты по таймеру, часто с разлётом осколков. Подходит для разрушения скрытых ядер. Фазовая торпеда и Пожиратель ядер также проходят сквозь планетарные щиты.
+Explosion Size	Радиус взрыва
+Crit Chance / Crit Damage	Шанс критического попадания / критический урон
+Effective Range	Эффективная дальность
+How far a shot travels before it expires, shown in km for flavor.	Дальность полёта снаряда до истечения его времени жизни. Километры указаны для наглядности.
+Payload (Megatons)	Мощность заряда (мегатонны)
+Flavor number: a weapon's burst damage dressed up as an explosive yield. Bigger means more damage, but it adds nothing to the other stats.	Урон залпа в условных единицах мощности взрыва. Показатель сам по себе не меняет остальные характеристики.
+Hull (Armor)	Корпус (броня)
+Your ship's main health. The battle HUD labels it [b]Armor[/b]. If it reaches zero the ship is destroyed. Hull damage [b]carries over[/b] between planets, so repair it at shops.	Основной запас здоровья корабля. В бою обозначен как [b]броня[/b]. При нуле корабль гибнет. Повреждения корпуса [b]сохраняются[/b] между планетами, поэтому ремонтируйся в магазинах.
+A health layer that takes damage before your hull. Shields are fully restored at the start of every fight.	Дополнительная защита, принимающая урон до корпуса. Щиты полностью восстанавливаются в начале каждого боя.
+Active Module	Активный модуль
+Ship Speed / Turn Rate	Скорость корабля / скорость поворота
+A shop service that restores your hull to full. Its price rises with how much is missing and how deep you are.	Услуга магазина, полностью ремонтирующая корпус. Чем больше повреждения и глубина, тем дороже ремонт.
+The ship you picked and are flying. Ship class traits and most of your stats apply to the flagship only.	Корабль, выбранный для управления. Бонусы класса и большинство характеристик действуют только на флагман.
+Wingman / Escort	Ведомый / эскорт
+AI escort ships that fly and fight beside you. They respawn at the start of every fight. Give them weapons and cores on the loadout screen.	Корабли под управлением ИИ, которые сражаются рядом с тобой. Они возвращаются в начале каждого боя. Оружие и ядра для них выбираются на экране снаряжения.
+How many wingman bays you have. Wingman perks add bays.	Количество мест для кораблей эскорта. Некоторые улучшения добавляют места.
+Wingman Weapons	Оружие эскорта
+Fleet Damage / Fleet Fire Rate / Fleet Hull	Урон / скорострельность / прочность флота
+Bonuses that apply to every wingman: more damage, faster firing and more hull. A core equipped on one wingman powers only that wingman.	Бонусы для всех кораблей эскорта: больше урона, выше скорострельность и прочнее корпус. Ядро одного ведомого усиливает только его.
+Rally Fleet	Сбор флота
+Right-click to send your wingmen toward the cursor. They keep firing on the way and hold the spot for a few seconds. Command Vessels (CMD) can rally with no cooldown.	Щёлкни правой кнопкой, чтобы направить эскорт к курсору. Корабли продолжают стрелять на ходу и удерживают точку несколько секунд. Командные корабли (CMD) могут сзывать эскорт без перезарядки.
+Switch Ship / Command Transfer	Переключение корабля / передача управления
+You can take direct control of any wingman. If your flagship is destroyed while a wingman survives, command transfers to it automatically and you can still win the fight. The run only ends when every ship is gone.	Можно напрямую управлять любым ведомым. Если флагман погибнет, а ведомый выживет, управление перейдёт к нему автоматически. Забег закончится, только когда погибнут все корабли.
+Anti-Wingman Planets	Планеты с обороной против эскорта
+Weapons, Cores & Perks	Оружие, ядра и улучшения
+[b]Weapons[/b] go in weapon slots and fire. [b]Cores[/b] are stat modules (damage, hull, cooldown...). [b]Perks[/b] are permanent upgrades for the run, like more speed, extra slots or extra wingmen.	[b]Оружие[/b] устанавливается в орудийные слоты. [b]Ядра[/b] меняют параметры, например урон, корпус или перезарядку. [b]Улучшения[/b] действуют до конца забега: повышают скорость, добавляют слоты или корабли эскорта.
+Rarity	Редкость
+Extinction / Supernova	Вымирание / Сверхновая
+Ultra-rare tiers that only appear from depth 13. They fire extra shots and hit far harder than Legendary: about ×5 (Extinction) and ×8 (Supernova) base damage.	Сверхредкие классы с глубины 13. Дают дополнительные выстрелы и наносят намного больше легендарного оружия: примерно ×5 («Вымирание») и ×8 («Сверхновая») от базового урона.
+Cursed	Проклятое
+Item Level (LVL ★)	Уровень предмета (ур. ★)
+The depth an item dropped at, plus a bonus from bosses. Higher-level weapons fire faster; higher-level cores roll bigger stats. Stars and their color show the level at a glance.	Уровень равен глубине получения с бонусом за боссов. Оружие высокого уровня стреляет быстрее, а его ядра получают более высокие характеристики. Уровень обозначают звёзды и их цвет.
+Upgrade / Forged	Улучшение / закалка
+Upgrade an item at a shop's upgrade bin to raise its level and power. After its 10th upgrade an item becomes [b]Forged[/b]: it gets a final +20% boost and can't be upgraded again.	Положи предмет в секцию улучшений магазина, чтобы поднять его уровень и мощность. После десятого улучшения предмет становится [b]закалённым[/b] и получает итоговые +20%. Дальнейшее улучшение недоступно.
+Fused Weapon	Слитое оружие
+If a reward screen rolls two copies of the same weapon, they fuse into one card with double shots and combined damage.	Если в наградах выпадают две копии одного оружия, они сливаются в одну карточку с двойным числом выстрелов и суммарным уроном.
+Diminishing Returns	Убывающая отдача
+Skip & Salvage	Пропустить и разобрать
+Pass on every reward card to take a permanent +10% to max speed, max shields or max hull instead.	Откажись от всех карточек, чтобы до конца забега получить +10% к максимальной скорости, щитам или корпусу.
+Every destroyed planet has a small chance to drop a bonus item.	Каждая уничтоженная планета с небольшим шансом оставляет дополнительный предмет.
+Ship Class Trait	Бонус класса корабля
+The unique bonus granted by a ship's class code (FDN, CRS, SB...). It applies to your flagship only. See Ship Classes in this encyclopedia.	Уникальный бонус класса корабля (FDN, CRS, SB и других). Он действует только на флагман. Подробнее смотри в разделе «Классы кораблей».
+Credits (CR)	Кредиты (CR)
+The run currency, spent at shops. Earned by destroying planets and enemy ships; deeper planets, Treasure Planets, bosses and raids pay more.	Валюта забега для покупок. Её дают за уничтожение планет и вражеских кораблей. Глубокие узлы, сокровищницы, боссы и рейды приносят больше.
+A star map stop (from depth 3) where you buy items, repair hull, buy flat max hull/shield, sell items and upgrade gear.	Узел звёздной карты с глубины 3. Здесь можно покупать, продавать и улучшать снаряжение, чинить корпус и увеличивать его прочность или ёмкость щита.
+Sell Bin / Upgrade Bin	Секция продажи / улучшений
+Drop an item in the [b]Sell Bin[/b] for credits, or in the [b]Upgrade Bin[/b] to raise its level. Each upgrade of the same item costs more than the last.	Перетащи предмет в [b]секцию продажи[/b], чтобы получить кредиты, или в [b]секцию улучшений[/b], чтобы поднять уровень. Каждое следующее улучшение предмета дороже предыдущего.
+Depth / Sector	Глубина / сектор
+Depth counts how many jumps you've made this run. Everything scales with it: planet toughness, defenses, rewards and credits. The sector name changes every 5 depths.	Глубина — число прыжков за забег. С ней растут прочность и оборона планет, награды и кредиты. Название сектора меняется каждые пять прыжков.
+Planet Cores (currency)	Планетарные ядра (валюта)
+Permanent currency earned by breaking cores and destroying planets. Banked even if the run fails. Spend them to unlock new ships and to re-roll Ship Circuits.	Постоянная валюта за разрушение ядер и планет. Сохраняется даже после поражения. Тратится на открытие кораблей и замену корабельных схем.
+From depth 40 you can retire to end the run on your own terms. Retiring multiplies the Planet Cores earned this run (×2, then +0.25× for every earlier retirement) and submits your score.	С глубины 40 можно досрочно завершить забег. Это умножает полученные ядра на ×2 с добавкой +0,25 за каждое прежнее досрочное завершение и отправляет итоговый счёт.
+Planet Killer Score / Rank	Очки и ранг истребителя планет
+Each run scores points for mass destroyed, depth reached and elites, bosses and raids defeated. Your Planet Killer Score is the lifetime total; it raises your Rank, which unlocks ships and Ship Circuit slots.	Очки начисляются за уничтоженную массу, глубину и победы над элитными целями, боссами и рейдами. Общий счёт повышает ранг и открывает корабли и слоты схем.
+Heavy Cannons	Тяжёлые пушки
+Aimed shells that lead your movement. Change direction to make them miss.	Пушки стреляют с упреждением. Меняй направление, чтобы уклониться.
+Point Defense (planet)	Точечная оборона (планета)
+On the star map this means the planet's machine guns: rapid bursts of weak bullets. Not to be confused with your own Point Defense.	На звёздной карте так обозначены планетарные пулемёты с быстрыми очередями слабых пуль. Корабельная противоракетная оборона работает иначе.
+Missile Silos	Ракетные шахты
+Slow homing missiles that chase you until their fuel runs out. Your Point Defense can shoot them down.	Медленные самонаводящиеся ракеты преследуют корабль, пока есть топливо. Корабельная ПРО может их сбить.
+Energy Beams	Энергетические лучи
+Orbital strikes telegraphed by a thin line and an X marker a second or two ahead. Move off the marker.	За секунду-две до орбитального удара появляются тонкая линия и метка X. Уйди с метки.
+Flak Cannons	Зенитные пушки
+Shells that explode around where you're about to be, damaging everything in the blast.	Снаряды взрываются там, где корабль должен оказаться, и поражают всё в радиусе.
+Gravity Mortars	Гравитационные мортиры
+Large, slow shots whose path curves back toward the planet.	Крупные медленные снаряды, траектория которых искривляется обратно к планете.
+Orbital Mines	Орбитальные мины
+Drift out and settle in orbit. Once armed they detonate when you or a wingman get close. They can't be shot down.	Выходят на орбиту и взрываются при сближении с твоим кораблём или эскортом. Сбить их нельзя.
+Tractor Beams	Тяговые лучи
+Charge up, then pull your ship toward the surface for a couple of seconds. No damage, but they drag you into other fire. Bigger ships are pulled less.	После зарядки на пару секунд тянут корабль к поверхности. Сами урона не наносят, но затягивают под огонь. Крупные корабли притягиваются слабее.
+Inner Cannons	Внутренние пушки
+Guns that only target ships that have tunneled inside the crust. They fire faster the closer you get to the center.	Стреляют только по кораблям внутри планетарной коры. Чем ближе к центру, тем чаще огонь.
+Enemy Ships	Вражеские корабли
+Defense ships, interceptors and battleships that orbit and attack you. They pay credits when destroyed. Use Toggle Target so guided weapons chase them.	Корабли обороны, перехватчики и линкоры атакуют с орбиты. За их уничтожение дают кредиты. Переключи цель, чтобы направить на них управляемое оружие.
+Storms	Бури
+Defense Lethality / Enemy Fire Rate	Урон обороны / скорострельность противника
+Star map multipliers on how hard and how often a planet's defenses shoot. Lethality starts climbing past depth 50.	Множители силы и частоты огня планетарной обороны на карте. Урон начинает расти после глубины 50.
+Planet Level	Уровень планеты
+A single difficulty number for a node, combining depth, node type, defenses, enemy ships, storms and shields. Compare it with your loadout before you jump.	Общая сложность узла с учётом глубины, типа цели, обороны, кораблей, бурь и щитов. Сравни её со своим снаряжением перед прыжком.
+A small planet packed with guns and always shielded.	Небольшая планета с плотной обороной и обязательным щитом.
+A bigger planet with more defenses and a good chance of enemy ships.	Крупная планета с усиленной обороной. Часто защищена вражескими кораблями.
+Boss / Elite Boss	Босс / элитный босс
+Large, tough planets. Their rewards drop higher-level items and an extra card.	Крупные, прочные планеты. За победу дают предметы более высокого уровня и дополнительную карточку награды.
+A rare node that pays a large credit bonus, and whose core drops extra items.	Редкий узел с большой наградой в кредитах и дополнительными предметами из ядра.
+Appears from depth 50. Boss-sized with triple-strength defenses and crust, but huge credit, score and reward payouts.	Появляется с глубины 50. Размер как у босса, тройная оборона и прочность коры, высокая награда в кредитах, очках и предметах.
+A station guarded by an interceptor fleet instead of a planet. Destroy the jammer to move on. Elite, Swarm, Heavy and Boss variants change the escort.	Вместо планеты — станция под прикрытием флота перехватчиков. Чтобы пройти дальше, уничтожь глушитель варпа. Состав эскорта зависит от варианта станции.
+Battleship Blockade	Блокада линкорами
+A planet guarded by several battleships.	Планета под охраной нескольких линкоров.
+A cloaked node with its stats hidden. Riskier, but it pays extra credits.	Скрытый узел с неизвестными характеристиками. Риск выше, но платят больше.
+Est. Yield	Ожидаемая добыча
+The credit range you can expect from a node.	Ожидаемый диапазон награды в кредитах.
+Survival %	Шанс выживания, %
+A rough estimate on the loadout screen comparing your damage and toughness to the target. A hint, not a simulation.	Примерная оценка на экране снаряжения. Сопоставляет твой урон и прочность с показателями цели.
+Co-op Difficulty	Сложность кооператива
+Apophosis	Апофозис
+Apophosis MRF-1	Апофозис MRF-1
+Hull	Корпус
+Hull:	Корпус:
+Shield	Щит
+Shield:	Щит:
+Hardpoints	Оружейные слоты
+Hardpoints:	Оружейные слоты:
+Fleet Capacity	Вместимость флота
+Fleet Capacity:	Вместимость флота:
+Point Defense:	Противоракетная оборона:
+Dimensions	Габариты
+Dimensions:	Габариты:
+Agility	Манёвренность
+Agility:	Манёвренность:
+Top Speed:	Максимальная скорость:
+Class Trait	Бонус класса
+Class Trait:	Бонус класса:
+Inherent Traits	Врождённые свойства
+Inherent Traits:	Врождённые свойства:
+Starting Armament	Стартовое вооружение
+Starting Armament:	Стартовое вооружение:
+Starts with:	Стартовое оснащение:
+Fleet Dreadnought	Флотский дредноут
+Cruiser Frame	Крейсерский корпус
+Siege Platform	Осадная платформа
+Stealth Bomber	Стелс-бомбардировщик
+Experimental Variant	Экспериментальная модель
+Long-Range Battery Ship	Корабль дальнобойной артиллерии
+Command Vessel	Командный корабль
+Dreadnought Vanguard	Авангардный дредноут
+Multirole Frame	Многоцелевой корпус
+Drone Vessel	Носитель дронов
+Frigate Vessel	Фрегат
+Capital Command Ship	Тяжёлый командный корабль
+Unclassified Hull	Неклассифицированный корпус
+Reinforced Bulkheads	Усиленные переборки
+Regenerative Shield Matrix	Самовосстанавливающаяся матрица щита
+Anchored Firing Solution	Огонь с неподвижной позиции
+Silent Running	Режим скрытности
+Overclocked Systems	Разогнанные системы
+Fleet Command Uplink	Канал управления флотом
+Last Stand	Последний рубеж
+Adaptive Requisition	Гибкое снабжение
+Swarm Coordination	Координация роя
+Salvage Protocols	Сбор трофеев
+Autonomous Dry Dock	Автономный сухой док
+No Class Trait	Без бонуса класса
+Runs begin with %d reward re-rolls instead of %d.	В начале забега доступно %d повторных выборов награды вместо %d.
++%d shield regeneration per second.	+%d к восстановлению щита в секунду.
++%d%% projectile speed on shots fired while not thrusting or turning. Repairs %s hull per second during battle.	Снаряды летят на %d%% быстрее при стрельбе без тяги и поворотов. В бою восстанавливается %s прочности корпуса в секунду.
+Enemy ships and planetary defenses cannot target or aim at the flagship for the first %d seconds of battle.	Первые %d сек. боя вражеские корабли и планетарная оборона не могут взять флагман на прицел.
+The right-click wingman rally has no cooldown. %d%% chance for any damage the flagship takes to be absorbed by a random wingman instead.	Команда сбора эскорта по правой кнопке мыши не требует перезарядки. С вероятностью %d%% случайный корабль эскорта принимает весь урон вместо флагмана.
+Once per battle, lethal damage instead leaves the flagship at 1 hull and invulnerable for %d seconds.	Раз за бой при смертельном попадании у флагмана остаётся 1 ед. прочности и появляется неуязвимость на %d сек.
++%d%% fleet fire rate for all wingmen.	+%d%% к скорострельности всех кораблей эскорта.
++%d credit for every planet destroyed and every enemy ship destroyed.	+%d кредитов за каждую уничтоженную планету и каждый вражеский корабль.
+Hull is fully repaired after every battle; hull damage never persists between planets.	Корпус полностью восстанавливается после каждого боя.
+This hull has no class trait.	У этого корпуса нет бонуса класса.
+Reliable all-rounder and quite maneuverable for the size.	Надёжный универсальный корабль, довольно манёвренный для своих размеров.
+Innate +10% Projectile Damage.	Врождённый бонус: +10% к урону снарядов.
+Wingman Size: Standard (75%)	Размер эскорта: стандартный (75%)
+Standard	Стандартный
+Wingman Size	Размер эскорта
+Wingman Size:	Размер эскорта:
+Heavy hull plating.	Толстая обшивка корпуса.
+Innate 15% Hull Damage Reduction.	Врождённый бонус: −15% получаемого корпусом урона.
+Equipped with 1 Point Defense System.	Установлена 1 система противоракетной обороны.
+Wingman Size: Bulky (90%)	Размер эскорта: крупный (90%)
+High starting shields.	Мощные стартовые щиты.
+Passive Shield Regeneration (+12/s).	Пассивное восстановление щита (+12/с).
+Limited starting slots.	Мало слотов на старте.
+Wingman Size: Compact (60%)	Размер эскорта: компактный (60%)
+Medium Hull.	Средняя прочность корпуса.
+One starting wingman.	Один корабль эскорта на старте.
+Innate +10% Beam Damage.	Врождённый бонус: +10% к урону лучевого оружия.
+Higher top speed.	Повышенная максимальная скорость.
+Industrial chassis.	Промышленное шасси.
+Starts with 2 escort fighters.	На старте два истребителя эскорта.
+Innate +15% Wingman Fleet Damage.	Врождённый бонус: +15% к урону эскорта.
+Wingman Size: Heavy Escorts (100%)	Размер эскорта: тяжёлые корабли (100%)
+Super-heavy class.	Сверхтяжёлый класс.
+Sluggish maneuvering.	Низкая манёвренность.
+Limited starting loadout.	Ограниченное стартовое оснащение.
+Innate +10% Max Hull & Shields.	Врождённый бонус: +10% к прочности корпуса и ёмкости щита.
+Equipped with 2 Point Defense Systems.	Установлены 2 системы противоракетной обороны.
+Wingman Size: Tiny Drones (40%)	Размер эскорта: мини-дроны (40%)
+Massive hull armor.	Мощная броня корпуса.
+No shield emitters.	Нет генераторов щита.
+Innate +15% Missile Damage.	Врождённый бонус: +15% к урону ракет.
+Equipped with 3 Point Defense Systems.	Установлены 3 системы противоракетной обороны.
+Wingman Size: Fighters (45%)	Размер эскорта: истребители (45%)
+Paper-thin hull but extremely fast and maneuverable.	Хрупкий корпус, очень высокая скорость и манёвренность.
+Starts with a 3-ship fleet.	На старте флот из трёх кораблей.
+Innate +300 Wingman Hull.	Врождённый бонус: +300 к прочности корпуса кораблей эскорта.
+Wingman Size: Frigate	Размер эскорта: фрегат
+Giant Capital Class Ship	Гигантский тяжёлый корабль
+Extremely slow. Massive shield and hull.	Очень медленный. Мощный щит и прочный корпус.
+Equipped with 4 Point Defense Anti-Missile Lasers	Установлены 4 лазера противоракетной обороны
+Wingman Size: Fighters	Размер эскорта: истребители
+Advanced Cruiser Frame.	Усовершенствованный крейсерский корпус.
+High top speed and durability.	Высокая максимальная скорость и прочность.
+Innate +10% Weapon Damage & Flight Speed.	Врождённый бонус: +10% к урону оружия и скорости полёта.
+Wingman Size: Frigate (45%)	Размер эскорта: фрегат (45%)
+Reinforced Dreadnought.	Усиленный дредноут.
+Massive hull integrity.	Очень прочный корпус.
+Innate 20% Hull Damage Reduction.	Врождённый бонус: −20% получаемого корпусом урона.
+Advanced Stealth Bomber.	Усовершенствованный стелс-бомбардировщик.
+Quick and highly manueverable for its size.	Быстрый и очень манёвренный для своих размеров.
+Innate +9% Critical Chance & +12% Beam Damage.	Врождённые бонусы: +9% к шансу критического удара и +12% к урону лучевого оружия.
+Heavy Vanguard.	Тяжёлый авангардный корабль.
+Strikes a balance of heavy armor and small escorts.	Сочетает тяжёлую броню и небольшой эскорт.
+Innate +10% Fleet Fire Rate.	Врождённый бонус: +10% к скорострельности флота.
+Fleet Command Vessel.	Командный корабль флота.
+Commands a large starting fleet.	На старте командует крупным флотом.
+Innate +12% Wingman Fleet Damage & +500 Fleet Hull.	Врождённые бонусы: +12% к урону и +500 к прочности корпуса кораблей эскорта.
+Wingman Size: Standard Fighters	Размер эскорта: стандартные истребители
+Experimental frigate hull with a fast recharge point defense laser.	Экспериментальный фрегат с быстрой перезарядкой лазера противоракетной обороны.
+Starts with +5 Credits.	На старте +5 кредитов.
+Innate +15% Ship Speed.	Врождённый бонус: +15% к скорости корабля.
+Wingman Size: Fighters (50%)	Размер эскорта: истребители (50%)
+Stripped-down hull for maximum sublight velocity.	Облегчённый корпус для максимальной досветовой скорости.
+Starts with +3 Credits.	На старте +3 кредита.
+Innate +5% Ship Speed.	Врождённый бонус: +5% к скорости корабля.
+Wingman Size: Standard (85%)	Размер эскорта: стандартный (85%)
+Small Frigate optimized for speed.	Небольшой скоростной фрегат.
+Starts with +5 credits	На старте +5 кредитов
+Dedicated anti-missile screen ship.	Корабль противоракетного прикрытия.
+Innate +30% PD Scan Range.	Врождённый бонус: +30% к дальности обнаружения системой ПРО.
+Starts with +6 Credits.	На старте +6 кредитов.
+Two Point Defense Lasers.	Два лазера противоракетной обороны.
+Aggressive hit-and-run hull.	Корабль для стремительных атак с быстрым отходом.
+Starts with +20 Credits.	На старте +20 кредитов.
+Innate +20% Crit Chance.	Врождённый бонус: +20% к шансу критического удара.
+Innate +15% Projectile Damage.	Врождённый бонус: +15% к урону снарядов.
+Expanded micro-bays for drone deployment.	Увеличенные отсеки для запуска дронов.
+Innate +5% Fleet Fire Rate.	Врождённый бонус: +5% к скорострельности флота.
+Wingman Size: Tiny (35%)	Размер эскорта: миниатюрный (35%)
+%f km W x %f km L	%f км в ширину × %f км в длину
+%dx %s	%d × %s
