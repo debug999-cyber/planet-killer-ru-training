@@ -1,0 +1,169 @@
+===== .godot/exported/133200997/export-33f82707cdb151f1288b2957685af9d5-RewardCardWidget.scn (1) =====
+2036	Shader
+===== .godot/exported/133200997/export-41dc317088477fe0a33ce8d106324a53-steamworks_panel.scn (4) =====
+1383	Installed version 4.18
+1852	ProgressBar/styles/background
+1853	ProgressBar/styles/fill
+2210	Steamworks
+===== .godot/exported/133200997/export-c236f5a221af505a0f809fc3a6f56a84-TestMainMenu.scn (1) =====
+4018	l{yx,
+===== .godot/exported/133200997/export-cff5cb144bb018d69914b42ce00578c3-DynamicMainMenu.scn (1) =====
+2289	Textlogo
+===== addons/godotsteam/godotsteam_plugin.gdc (2) =====
+685	Community, Sponsors
+1105	GodotSteam v%s | %s | %s
+===== audio/SoundManager.gdc (1) =====
+4073	modulate:a
+===== inventoryweapons/LoadoutScreen.gdc (3) =====
+271	%s%.*fe%d
+2609	[/b] [color=#
+5147	x (
+===== inventoryweapons/RewardCardWidget.gdc (3) =====
+2620	[/color][/b] (Lvl
+2621	[/color][/b] (Lvl 
+2671	[b][color=#
+===== inventoryweapons/RewardOverlay.gdc (1) =====
+4406	position:y
+===== inventoryweapons/RunState.gdc (1) =====
+2192	Steam
+===== inventoryweapons/ShipDataFactory.gdc (1) =====
+4262	pk_generated_%d
+===== net/NetCoop.gdc (18) =====
+74	 (Hamachi)
+77	 (Radmin)
+339	.netcoop_bak
+340	.none
+352	1v1
+355	2v2
+1601	NetCoopCursorP%d
+1691	P%d
+1692	P%d  %s
+1771	PlanetKiller-NetCoop|
+2640	[NetCoop] 
+3206	autoload/CoopNet
+3555	e%d
+4123	netcoop_%s_%d.txt
+4178	p%d
+4201	peer%d
+4430	q%d
+5042	w%d
+===== net/discovery.gdc (3) =====
+1130	Hamachi
+1753	Planet Killer game
+1884	Radmin VPN
+===== net/hooks/MainControllerNet.gdc (6) =====
+630	Center/ContinueButton
+631	Center/RetireButton
+632	Center/RetireLabel
+1610	NetCoopPlayer%d
+3625	fire_slot_%d
+5039	vs_test_%d
+===== net/net_safety.gdc (12) =====
+607	Callable(
+943	Expression
+944	ExtResource(
+1642	NodePath(
+1653	Object
+1654	Object\s*\(
+1655	Object\s*\(\s*([A-Za-z0-9_]+)
+1929	Resource\s*\(
+1930	Resource\s*\(\s*"([^"]*)"(?:\s*,\s*"([^"]*)")?\s*\)
+2085	Signal(
+2226	SubResource(
+3026	\u
+===== net/steam_lobby.gdc (3) =====
+331	+connect_lobby
+332	+connect_lobby %d
+2203	Steam: 
+===== net/tools/install_netcoop.gdc (31) =====
+33	        return 1.0\n
+34	        v /= COOP_PLANET_ARMOR_MULT\n
+35	        v /= COOP_PLANET_ARMOR_MULT\n    return maxf(v, 1.0e-300)\n
+36	    # Online co-op: every player past two makes the crust tougher still.\n
+37	    if not is_coop:\n
+38	    return 1.0 + COOP_EXTRA_PLAYER_SCALE * float(extra)\n
+39	    return maxf(v, 1.0e-300)\n
+40	    return maxi(count + 1, int(ceil(float(count) * mult)))\n
+41	    scaled.dmg_mult = enc.dmg_mult * COOP_DEFENSE_DMG_MULT\n
+42	    scaled.dmg_mult = enc.dmg_mult * COOP_DEFENSE_DMG_MULT * get_coop_extra_player_mult()\n
+43	    v /= get_coop_extra_player_mult()\n
+44	    var extra: int = clampi(online_player_count, 2, 6) - 2\n
+131	## Difficulty multiplier for players past the regular two in an online co-op\n
+132	## Online co-op with more than two players: each player past the regular two\n
+133	## Players in the current online co-op session (set by NetCoop; 0 = not\n
+134	## adds this much on top of the co-op multipliers above, to planet armor,\n
+135	## online). Not saved: a resumed run takes it from whoever is connected.\n
+136	## planet defense damage and enemy ship hull + damage (additive: 3 players\n
+137	## run. 1.0 solo, in couch co-op and with two online players.\n
+138	## x1.3, 4 players x1.6, 6 players x2.2).\n
+300	(\w+)="([^"]*)"
+337	.bak
+338	.gdignore
+2987	[ext_resource %s]
+3025	\[ext_resource [^\]]*\]
+3207	autoload/RunStateSingleton
+3434	const COOP_COUNTS_TOWARD_TOTAL_SCORE: bool = true\n
+3435	const COOP_EXTRA_PLAYER_SCALE: float = 0.30\n
+3679	func get_coop_extra_player_mult() -> float:\n
+4191	path="%s"
+5017	var online_player_count: int = 0\n
+===== net/ui/MultiplayerMenu.gdc (1) =====
+3009	[locked] 
+===== net/ui/NetChat.gdc (1) =====
+1508	MarginContainer/MainRow/LeftColumn
+===== scripts/DynamicMainMenu.gdc (4) =====
+1507	MarginContainer/Label
+2398	UILayer/MainMenuUI/VBoxContainer/ResumeCoopButton
+2399	UILayer/MainMenuUI/VBoxContainer/StartCoopButton
+3725	global_position:y
+===== scripts/GalacticShopOverlay.gdc (3) =====
+91	 CR)
+2957	[color=%s]%d CR[/color]
+4548	scale:y
+===== scripts/GameGlossary.gdc (10) =====
+4999	unknown signal classified cloaked hidden
+5008	upgrade forge forged +n
+5021	velocity speed muzzle hypersonic
+5033	volatile chain reaction explosion artificial
+5034	volley spread salvo cone multi shot
+5110	warp jammer station interceptor
+5136	wingman damage fire rate unarmed
+5137	wingman damage planet modifier
+5138	wingman escort drone fleet
+5150	yield credits estimate
+===== scripts/LoadoutCompareTooltip.gdc (1) =====
+356	44ff66
+===== scripts/PlanetCore.gdc (1) =====
+326	+1 CR
+===== scripts/PlayerShip.gdc (1) =====
+1821	PlayerShip%d
+===== scripts/ShipSelectScreen.gdc (17) =====
+104	 [color=
+111	 [font_size=10][color=
+128	 • [color=
+2672	[b][font_size=19][color=
+2675	[b][font_size=24][color=
+2760	[color=
+2880	[color=#aaaaaa][b]Class Trait[/b] [color=
+2988	[font_size=
+2990	[font_size=11][color=
+3010	[outline_size=2][outline_color=
+3011	[outline_size=3][outline_color=
+3012	[outline_size=6][outline_color=
+3027	]None[/color]
+3031	][color=
+3724	global_position:x
+4428	px, CD: 
+5174	• [color=
+===== scripts/TransitionManager.gdc (3) =====
+255	%s f=%d  %s
+3153	add_child(new_root)
+3413	color:a
+===== ui/FPSCounter.gdc (1) =====
+961	FPS: %d
+===== ui/PlanetIntegrityHUD.gdc (3) =====
+962	FPS: %d\n
+1962	Root/IntegrityBar
+1963	Root/IntegrityLabel
+===== ui/StarMapController.gdc (1) =====
+204	%.1fe%d

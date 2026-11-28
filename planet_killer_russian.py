@@ -53,10 +53,6 @@ class RussianTranslation extends Translation:
 		if PHRASES.has(stripped):
 			var start := source.find(stripped)
 			return source.substr(0, start) + PHRASES[stripped] + source.substr(start + stripped.length())
-		for prefix in PackedStringArray(["• ", "— "]):
-			if stripped.begins_with(prefix):
-				var start := source.find(stripped) + prefix.length()
-				return source.substr(0, start) + _translate_line(source.substr(start))
 		for entry in formats:
 			if not stripped.begins_with(entry[0]):
 				continue
@@ -69,6 +65,10 @@ class RussianTranslation extends Translation:
 				var start := source.find(stripped)
 				var translated: String = entry[2].format(values)
 				return source.substr(0, start) + translated + source.substr(start + stripped.length())
+		for prefix in PackedStringArray(["• ", "— "]):
+			if stripped.begins_with(prefix):
+				var start := source.find(stripped) + prefix.length()
+				return source.substr(0, start) + _translate_line(source.substr(start))
 		return source
 
 	func _get_message(message: StringName, _context: StringName) -> StringName:
@@ -193,9 +193,8 @@ def compile_formats(phrases):
         start = PLACEHOLDER.search(source).start()
         prefix = source[:start]
         suffix = PLACEHOLDER.sub("", source[start:])
-        if not any(character.isalpha() for character in prefix) and (
-            fields[0] == "s" or not any(character.isalpha() for character in suffix)
-        ):
+        # Шаблон без единой буквы вне подстановок нечего переводить: «%d/%d», «%s: %d».
+        if not any(character.isalpha() for character in prefix + suffix):
             continue
         pieces = ["^"]
         cursor = 0
